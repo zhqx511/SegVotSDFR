@@ -1,0 +1,244 @@
+{
+  "crop_lo": [
+    0,
+    0,
+    0
+  ],
+  "crop_hi": [
+    64,
+    60,
+    48
+  ],
+  "crop_shape": [
+    64,
+    60,
+    48
+  ],
+  "spacing_mm": [
+    1.100000023841858,
+    1.2000000476837158,
+    1.2999999523162842
+  ],
+  "axis_permutation": [
+    0,
+    1,
+    2
+  ],
+  "mode": "3d",
+  "anchor_count": 961,
+  "shell_voxels": 12130,
+  "warnings": [],
+  "intensity": {
+    "modality": "MRI",
+    "roi_count": 169416,
+    "raw_percentiles": [
+      50.83096694946289,
+      74.03543853759766,
+      100.69088363647461,
+      405.5336898803711,
+      433.33935546875
+    ],
+    "clip": [
+      71.69712333679199,
+      410.277224731445
+    ],
+    "center": 100.69088363647461,
+    "scale": 14.131164268001616,
+    "normalization": "robust"
+  },
+  "graph_sigma_work_axes": [
+    1.1677520275115967,
+    1.2024405002593994,
+    1.2194815874099731
+  ],
+  "region_training_records": 26352,
+  "region_cv": [
+    0.9988006396588487,
+    0.9985721085197525,
+    0.9988785645626401
+  ],
+  "physical": {
+    "coverage": 1.0,
+    "counts": [
+      [
+        2772,
+        3186
+      ],
+      [
+        2839,
+        3900
+      ],
+      [
+        418,
+        3860
+      ],
+      [
+        1629,
+        3192
+      ],
+      [
+        403,
+        3863
+      ],
+      [
+        2856,
+        3908
+      ],
+      [
+        2760,
+        3187
+      ],
+      [
+        1998,
+        3858
+      ],
+      [
+        1636,
+        3197
+      ],
+      [
+        1997,
+        3871
+      ],
+      [
+        983,
+        3822
+      ],
+      [
+        903,
+        3841
+      ]
+    ]
+  },
+  "edge_training": {
+    "training_records": 7612,
+    "positive": 1903,
+    "fold_balanced_accuracy": [
+      0.9956989247311828,
+      0.9896252948648159,
+      0.9951624049758121
+    ],
+    "enabled": true,
+    "features": 50,
+    "axes": [
+      0,
+      1,
+      2
+    ]
+  },
+  "arbitration": {
+    "conflict_voxels": 210,
+    "gate_voxels": 19,
+    "actual_edits": 19,
+    "proxy_main": 363.5293268991843,
+    "proxy_candidate": 345.52113906162936
+  },
+  "selected": "dual_fixed",
+  "changes_vs_ge2": 3958,
+  "changes_vs_main": 19,
+  "anchors_preserved": 961,
+  "max_field_residual_mm": 2.9042561054229736,
+  "image_io": {
+    "backend": "native_nifti1",
+    "slope": 1.0,
+    "intercept": 0.0,
+    "unit_code": 2,
+    "assume_mm": false,
+    "dtype": "float32",
+    "qform_code": 0,
+    "sform_code": 1
+  },
+  "mask_io": {
+    "ge1": {
+      "backend": "native_nifti1",
+      "slope": 1.0,
+      "intercept": 0.0,
+      "unit_code": 2,
+      "assume_mm": false,
+      "dtype": "uint16",
+      "qform_code": 0,
+      "sform_code": 1
+    },
+    "ge2": {
+      "backend": "native_nifti1",
+      "slope": 1.0,
+      "intercept": 0.0,
+      "unit_code": 2,
+      "assume_mm": false,
+      "dtype": "uint16",
+      "qform_code": 0,
+      "sform_code": 1
+    },
+    "ge3": {
+      "backend": "native_nifti1",
+      "slope": 1.0,
+      "intercept": 0.0,
+      "unit_code": 2,
+      "assume_mm": false,
+      "dtype": "uint16",
+      "qform_code": 0,
+      "sform_code": 1
+    }
+  },
+  "elapsed_seconds": 7.207634449005127,
+  "n4": false,
+  "labels": null,
+  "config": {
+    "modality": "MRI",
+    "spatial_mode": "auto",
+    "plane_axis": null,
+    "ct_clip": [
+      -200.0,
+      300.0
+    ],
+    "normalization": "robust",
+    "percentiles": [
+      0.5,
+      99.5
+    ],
+    "roi_mm": 24.0,
+    "n4": false,
+    "graph_sigma_mode": "adaptive",
+    "graph_sigma": 30.0,
+    "graph_sigma_quantile": 75.0,
+    "graph_sigma_floor": 0.15,
+    "relative_profiles": true,
+    "near_mm": 1.5,
+    "train_band_mm": 12.0,
+    "optimization_band_mm": 20.0,
+    "axial_step_mm": 20.0,
+    "axial_train_mm": 25.0,
+    "axial_sigma_mm": 15.0,
+    "axial_support_mm": 35.0,
+    "local_radius_mm": 20,
+    "local_centers": 12,
+    "shell_sigma_mm": 8.0,
+    "anchor_sigma_mm": 1.0,
+    "main_rounds": 5,
+    "residual_clip_mm": 3.0,
+    "cumulative_cap_mm": 8.0,
+    "main_image_weight": 2.0,
+    "aux_image_weight": 3.0,
+    "prior_weights": [
+      0.25,
+      0.5,
+      0.25
+    ],
+    "aux_appearance": "physical30",
+    "edge_strength": 2.0,
+    "arbitration_penalty": 0.25,
+    "graph_smoothness": 1.0,
+    "min_boundary_positive": 40,
+    "min_boundary_cv": 0.65,
+    "min_region_cv": 0.6,
+    "selection": "proxy",
+    "proxy_edit_penalty": 0.15,
+    "max_edit_fraction": 0.35,
+    "max_crop_voxels": 16000000,
+    "max_graph_voxels": 1500000,
+    "max_training_per_class": 60000,
+    "sample_seed": 1701,
+    "threads": 2,
+    "save_fields": false
+  }
+}

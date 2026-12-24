@@ -1,0 +1,6 @@
+case_id,organ,image,ge1,ge2,ge3,config,labels,assume_mm
+lits_000,liver,/data/LiTS/volume-0.nii.gz,/pred/lits/ge1.nii.gz,/pred/lits/ge2.nii.gz,/pred/lits/ge3.nii.gz,configs/lits_liver_ct.json,1;2,false
+amos_0013,spleen,/data/AMOS/amos_0013.nii.gz,/pred/amos/ge1.nii.gz,/pred/amos/ge2.nii.gz,/pred/amos/ge3.nii.gz,configs/amos_0013_legacy.json,,false
+amos_xxxx,liver,/data/AMOS/amos_xxxx.nii.gz,/pred/amos_mr/ge1.nii.gz,/pred/amos_mr/ge2.nii.gz,/pred/amos_mr/ge3.nii.gz,configs/amos_mri.json,6,false
+mmwhs_mr_01,myocardium,/data/MMWHS/mr_train_1001_image.nii.gz,/pred/heart/ge1.nii.gz,/pred/heart/ge2.nii.gz,/pred/heart/ge3.nii.gz,configs/mmwhs_mri.json,205,false
+liver_mri_001,liver,/data/liver_mri/image.nii.gz,/pred/liver_mri/ge1.nii.gz,/pred/liver_mri/ge2.nii.gz,/pred/liver_mri/ge3.nii.gz,configs/liver_mri.json,,false

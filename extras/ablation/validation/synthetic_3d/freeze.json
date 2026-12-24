@@ -1,0 +1,37 @@
+{
+  "truth_read": false,
+  "inputs": {
+    "image": {
+      "path": "/mnt/data/ma_guarded_v71/validation/temporary_inputs/synthetic_image.nii.gz",
+      "sha256": "b8ac3eb06befc0c72381c79e9b2c2cf204f1a9060392d7877939a0394ac53230"
+    },
+    "ge1": {
+      "path": "/mnt/data/ma_guarded_v71/validation/temporary_inputs/synthetic_ge1.nii.gz",
+      "sha256": "8710622e47ec37fc568687dd7afd01fb00b28f47a5fc72e1ae0ba022be0cc606"
+    },
+    "ge2": {
+      "path": "/mnt/data/ma_guarded_v71/validation/temporary_inputs/synthetic_ge2.nii.gz",
+      "sha256": "aa3a708fcc38c1408db1bf8282e0c6f5e9697a065374a4cb09743ccfd752b7fa"
+    },
+    "ge3": {
+      "path": "/mnt/data/ma_guarded_v71/validation/temporary_inputs/synthetic_ge3.nii.gz",
+      "sha256": "b6118a8ce2b14e73f926dd8dabd6f2599b179a91b277536d353047697f27f2cb"
+    }
+  },
+  "outputs": {
+    "ge2.nii.gz": "c8e23e6b6a6132e81802247c399fd62e04959694d9a982e7d801a78aeaae2b7e",
+    "main_A.nii.gz": "a07002a153c54dde3176cb0f91bb18bf8cb621dd3559907cdb14aa8e2a3b818d",
+    "aux_B.nii.gz": "e8f40278195352f9f95d43a023e18cab1599c13c98b682e58cccab8c9e60b3cc",
+    "refined.nii.gz": "d8827f0e3dd029f666aba5eb41f2a3b5e263cd88f244338b289b1500bab9dabe",
+    "anchors.nii.gz": "ed6ad7bb0dd79d07ba63f624b63e3180cf56701a175f228ff2820c14ceefa163",
+    "diagnostics.json": "2348dca39b736d25cc057c2f0fc261c8fff91fae4a8bb4719510329d425cfe80"
+  },
+  "code": {
+    "image_io.py": "1712836ad6cef5064aadd4b53e927e1173fa88515712f00e22ace08f010596c6",
+    "legacy_support.py": "8c0b010a544fbe81757d1db064f336566c298078e323c07e35089a990080a40e",
+    "dual.py": "49f3a11131b2eed99c2c5592ec4d40591a3c29f58917a3a6a4013a4a78ff461f",
+    "config.py": "0e872899732a259d59684f91ced4f3cdf48f87a073c4f6520c797ed8a28e36ba",
+    "refine.py": "c248628bf743a313d02af1e8e666411ec75d2b2c37a6c498e196235e2c58fe71",
+    "preprocessing.py": "d69da3ed31b880b76e957a97b343ea6161af141d91c6e2241746fd002976d375"
+  }
+}

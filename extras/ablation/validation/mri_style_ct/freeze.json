@@ -1,0 +1,37 @@
+{
+  "truth_read": false,
+  "inputs": {
+    "image": {
+      "path": "/mnt/data/ma_guarded_v71/validation/temporary_inputs/mri_style_ct.nii.gz",
+      "sha256": "ba89eb996461628c8586c21280dc23a646607aee1c5078fb6441da8b06fe0566"
+    },
+    "ge1": {
+      "path": "/mnt/data/dual_nsc_v7/blind_input/ge1.nii.gz",
+      "sha256": "a02791d0814265fbca8bda071b683a811233aa1df457bc3c4cd8809afb897c39"
+    },
+    "ge2": {
+      "path": "/mnt/data/dual_nsc_v7/blind_input/ge2.nii.gz",
+      "sha256": "6a6097c147eb038724af062cca9319c1c9c88add336074ae7732a8bfc5f79a32"
+    },
+    "ge3": {
+      "path": "/mnt/data/dual_nsc_v7/blind_input/ge3.nii.gz",
+      "sha256": "1bc3e13c45c78ac8ea617a70602f2da45486b0cc29773fe489e1218ee8a7ede4"
+    }
+  },
+  "outputs": {
+    "ge2.nii.gz": "a788a817050d5452a001d595bad9d203bddeabd9e094a28e867351b792595c0b",
+    "main_A.nii.gz": "cf77bb6bc316b5e7e2bb396f840c6347a00d1a3380c18866e0cde87902e59ac7",
+    "aux_B.nii.gz": "247b4ca3c807ad8ea122edc1accbb49d5d6a95f821b995f3731b33209c45eb9e",
+    "refined.nii.gz": "e7e147cec4e68dd8516cdb971230e02deb9015e409af9b8c8ba7112e66723977",
+    "anchors.nii.gz": "0cce4cb74e1ff4fc78aaf0c235be9bf063bafe314640068e2f611ae16782f64c",
+    "diagnostics.json": "ba4397b4ffa4a802698479ee88e6e1a23a0109caae0c9aba947362b45382d556"
+  },
+  "code": {
+    "image_io.py": "1712836ad6cef5064aadd4b53e927e1173fa88515712f00e22ace08f010596c6",
+    "legacy_support.py": "8c0b010a544fbe81757d1db064f336566c298078e323c07e35089a990080a40e",
+    "dual.py": "49f3a11131b2eed99c2c5592ec4d40591a3c29f58917a3a6a4013a4a78ff461f",
+    "config.py": "0e872899732a259d59684f91ced4f3cdf48f87a073c4f6520c797ed8a28e36ba",
+    "refine.py": "c248628bf743a313d02af1e8e666411ec75d2b2c37a6c498e196235e2c58fe71",
+    "preprocessing.py": "d69da3ed31b880b76e957a97b343ea6161af141d91c6e2241746fd002976d375"
+  }
+}

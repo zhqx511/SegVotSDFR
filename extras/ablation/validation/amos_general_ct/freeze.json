@@ -1,0 +1,37 @@
+{
+  "truth_read": false,
+  "inputs": {
+    "image": {
+      "path": "/mnt/data/dual_nsc_v7/blind_input/ct.nii.gz",
+      "sha256": "eb32b1d2f7a705ca9cbb3af3576edc98405657f95fc8fc1f90b8b8614936aba2"
+    },
+    "ge1": {
+      "path": "/mnt/data/dual_nsc_v7/blind_input/ge1.nii.gz",
+      "sha256": "a02791d0814265fbca8bda071b683a811233aa1df457bc3c4cd8809afb897c39"
+    },
+    "ge2": {
+      "path": "/mnt/data/dual_nsc_v7/blind_input/ge2.nii.gz",
+      "sha256": "6a6097c147eb038724af062cca9319c1c9c88add336074ae7732a8bfc5f79a32"
+    },
+    "ge3": {
+      "path": "/mnt/data/dual_nsc_v7/blind_input/ge3.nii.gz",
+      "sha256": "1bc3e13c45c78ac8ea617a70602f2da45486b0cc29773fe489e1218ee8a7ede4"
+    }
+  },
+  "outputs": {
+    "ge2.nii.gz": "916fabe540ef5a4e8386e19c56171577d790eb64a5907ba1998931a6987356bb",
+    "main_A.nii.gz": "6b0003a6ea0024e57d5a7a2bf4ff1f084ddb85c84c344efe293f1923a3f911bf",
+    "aux_B.nii.gz": "733486506d4f17671097f263cc51c657c29acec58e384e1fa6f331779d1c4b39",
+    "refined.nii.gz": "b58b7afdbb3c52cce5db4524b7241ac184c13f3baf3870ca56b589f2616e1cdb",
+    "anchors.nii.gz": "7d6fc867b1907240e6f427686bfbaacc53eeb5b98dfe784ca332c470bcc238de",
+    "diagnostics.json": "ced95b26f561775b36a373d7c1ee8d7b25b3b8815eadbe2d6c736e8269d112e8"
+  },
+  "code": {
+    "image_io.py": "1712836ad6cef5064aadd4b53e927e1173fa88515712f00e22ace08f010596c6",
+    "legacy_support.py": "8c0b010a544fbe81757d1db064f336566c298078e323c07e35089a990080a40e",
+    "dual.py": "49f3a11131b2eed99c2c5592ec4d40591a3c29f58917a3a6a4013a4a78ff461f",
+    "config.py": "0e872899732a259d59684f91ced4f3cdf48f87a073c4f6520c797ed8a28e36ba",
+    "refine.py": "c248628bf743a313d02af1e8e666411ec75d2b2c37a6c498e196235e2c58fe71",
+    "preprocessing.py": "d69da3ed31b880b76e957a97b343ea6161af141d91c6e2241746fd002976d375"
+  }
+}

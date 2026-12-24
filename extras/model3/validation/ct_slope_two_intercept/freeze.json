@@ -1,0 +1,37 @@
+{
+  "truth_read": false,
+  "inputs": {
+    "image": {
+      "path": "/mnt/data/ma_guarded_v71/validation/temporary_inputs/ct_slope_two_intercept.nii.gz",
+      "sha256": "7915e6df97d3e1981c8b3aa981bd52ecf24162c4e446cf41673e63603497506d"
+    },
+    "ge1": {
+      "path": "/mnt/data/dual_nsc_v7/blind_input/ge1.nii.gz",
+      "sha256": "a02791d0814265fbca8bda071b683a811233aa1df457bc3c4cd8809afb897c39"
+    },
+    "ge2": {
+      "path": "/mnt/data/dual_nsc_v7/blind_input/ge2.nii.gz",
+      "sha256": "6a6097c147eb038724af062cca9319c1c9c88add336074ae7732a8bfc5f79a32"
+    },
+    "ge3": {
+      "path": "/mnt/data/dual_nsc_v7/blind_input/ge3.nii.gz",
+      "sha256": "1bc3e13c45c78ac8ea617a70602f2da45486b0cc29773fe489e1218ee8a7ede4"
+    }
+  },
+  "outputs": {
+    "ge2.nii.gz": "80405bfe6e85d74a3e268f0b9ea859701e6a82bb5ce66040a6f114dea4acc9d2",
+    "main_A.nii.gz": "561d1867220b7c3a14728f52f464b9c7f1a6b86f1a048a796dfa5b503c3c4d8f",
+    "aux_B.nii.gz": "d57feeb08d469f9b8b4e30457d2435539b21aabafccc0f9657db44635f779ff8",
+    "refined.nii.gz": "d901bd75cb9207b521627542a1aea2cea2d6fa1412b1bdc207aa1e1fab592d5b",
+    "anchors.nii.gz": "f924aaa09c62291fa0f0d490ae499ea51c8cb42a4949365c0cc2305dd0e0760e",
+    "diagnostics.json": "3847b5a7023c84e2bbd0f6a967dc0717d1bb378b0634fb45ef94311015b7e365"
+  },
+  "code": {
+    "image_io.py": "1712836ad6cef5064aadd4b53e927e1173fa88515712f00e22ace08f010596c6",
+    "legacy_support.py": "8c0b010a544fbe81757d1db064f336566c298078e323c07e35089a990080a40e",
+    "dual.py": "49f3a11131b2eed99c2c5592ec4d40591a3c29f58917a3a6a4013a4a78ff461f",
+    "config.py": "0e872899732a259d59684f91ced4f3cdf48f87a073c4f6520c797ed8a28e36ba",
+    "refine.py": "c248628bf743a313d02af1e8e666411ec75d2b2c37a6c498e196235e2c58fe71",
+    "preprocessing.py": "d69da3ed31b880b76e957a97b343ea6161af141d91c6e2241746fd002976d375"
+  }
+}

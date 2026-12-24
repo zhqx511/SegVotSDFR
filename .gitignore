@@ -1,0 +1,20 @@
+__pycache__/
+*.py[cod]
+.venv/
+outputs/*
+!outputs/README.md
+weights/*
+!weights/README.md
+data/*
+!data/README.md
+*.nii
+*.nii.gz
+*.npz
+*.pt
+*.pth
+.DS_Store
+# keep the small synthetic Stage II validation fixtures
+!code/stage2/validation/fixtures/*.nii.gz
+logs/
+repro_runs/
+out/

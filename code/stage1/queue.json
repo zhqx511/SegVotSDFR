@@ -1,0 +1,6831 @@
+{
+  "built_at": "2026-12-01T19:54:10+08:00",
+  "source_queue": "/data/t411_882/queue.json",
+  "csv": "/root/work/backup/lunwen/per_case_nonbladder_882.csv",
+  "csv_md5": "16da48dde1c18a89f19c214ddda94ce2",
+  "csv_n": 882,
+  "method": "new_mbz3",
+  "pack": "/data/t391_cascade/packs/new_mbz3/pack.json",
+  "n_jobs": 848,
+  "jobs": [
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0001_liver",
+      "slot": "amos_0396_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0004_liver",
+      "slot": "amos_0086_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0005_liver",
+      "slot": "amos_0396_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0006_liver",
+      "slot": "amos_0086_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0007_liver",
+      "slot": "amos_0396_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0008_liver",
+      "slot": "amos_0396_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0009_liver",
+      "slot": "amos_0086_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0010_liver",
+      "slot": "amos_0086_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0011_liver",
+      "slot": "amos_0086_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0014_liver",
+      "slot": "amos_0086_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0015_liver",
+      "slot": "amos_0396_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0016_liver",
+      "slot": "amos_0086_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0017_liver",
+      "slot": "amos_0086_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0019_liver",
+      "slot": "amos_0086_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0021_liver",
+      "slot": "amos_0086_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0022_liver",
+      "slot": "amos_0396_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0023_liver",
+      "slot": "amos_0086_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0024_liver",
+      "slot": "amos_0086_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0025_liver",
+      "slot": "amos_0086_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0027_liver",
+      "slot": "amos_0086_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0030_liver",
+      "slot": "amos_0086_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0033_liver",
+      "slot": "amos_0086_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0035_liver",
+      "slot": "amos_0086_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0036_liver",
+      "slot": "amos_0086_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0038_liver",
+      "slot": "amos_0086_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0042_liver",
+      "slot": "amos_0086_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0043_liver",
+      "slot": "amos_0086_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0044_liver",
+      "slot": "amos_0396_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0045_liver",
+      "slot": "amos_0396_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0047_liver",
+      "slot": "amos_0396_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0048_liver",
+      "slot": "amos_0396_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0049_liver",
+      "slot": "amos_0396_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0050_liver",
+      "slot": "amos_0396_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0052_liver",
+      "slot": "amos_0396_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0054_liver",
+      "slot": "amos_0396_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0056_liver",
+      "slot": "amos_0396_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0057_liver",
+      "slot": "amos_0396_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0058_liver",
+      "slot": "amos_0396_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0059_liver",
+      "slot": "amos_0086_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0060_liver",
+      "slot": "amos_0396_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0064_liver",
+      "slot": "amos_0086_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0066_liver",
+      "slot": "amos_0086_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0067_liver",
+      "slot": "amos_0086_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0069_liver",
+      "slot": "amos_0086_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0070_liver",
+      "slot": "amos_0396_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0071_liver",
+      "slot": "amos_0086_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0072_liver",
+      "slot": "amos_0396_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0075_liver",
+      "slot": "amos_0086_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0076_liver",
+      "slot": "amos_0396_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0077_liver",
+      "slot": "amos_0396_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0078_liver",
+      "slot": "amos_0086_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0079_liver",
+      "slot": "amos_0396_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0081_liver",
+      "slot": "amos_0396_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0083_liver",
+      "slot": "amos_0086_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0084_liver",
+      "slot": "amos_0086_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0088_liver",
+      "slot": "amos_0086_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0089_liver",
+      "slot": "amos_0086_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0092_liver",
+      "slot": "amos_0086_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0094_liver",
+      "slot": "amos_0086_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0097_liver",
+      "slot": "amos_0086_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0098_liver",
+      "slot": "amos_0086_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0099_liver",
+      "slot": "amos_0396_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0102_liver",
+      "slot": "amos_0396_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0103_liver",
+      "slot": "amos_0396_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0104_liver",
+      "slot": "amos_0086_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0105_liver",
+      "slot": "amos_0396_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0106_liver",
+      "slot": "amos_0396_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0109_liver",
+      "slot": "amos_0396_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0110_liver",
+      "slot": "amos_0086_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0111_liver",
+      "slot": "amos_0086_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0112_liver",
+      "slot": "amos_0396_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0113_liver",
+      "slot": "amos_0396_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0115_liver",
+      "slot": "amos_0396_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0116_liver",
+      "slot": "amos_0086_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0117_liver",
+      "slot": "amos_0396_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0118_liver",
+      "slot": "amos_0086_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0119_liver",
+      "slot": "amos_0086_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0121_liver",
+      "slot": "amos_0086_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0124_liver",
+      "slot": "amos_0086_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0125_liver",
+      "slot": "amos_0396_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0126_liver",
+      "slot": "amos_0086_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0127_liver",
+      "slot": "amos_0086_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0128_liver",
+      "slot": "amos_0396_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0129_liver",
+      "slot": "amos_0086_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0131_liver",
+      "slot": "amos_0396_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0133_liver",
+      "slot": "amos_0396_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0134_liver",
+      "slot": "amos_0086_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0135_liver",
+      "slot": "amos_0086_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0137_liver",
+      "slot": "amos_0086_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0138_liver",
+      "slot": "amos_0086_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0140_liver",
+      "slot": "amos_0396_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0141_liver",
+      "slot": "amos_0086_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0142_liver",
+      "slot": "amos_0396_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0143_liver",
+      "slot": "amos_0396_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0147_liver",
+      "slot": "amos_0086_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0149_liver",
+      "slot": "amos_0086_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0150_liver",
+      "slot": "amos_0396_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0152_liver",
+      "slot": "amos_0086_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0153_liver",
+      "slot": "amos_0086_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0154_liver",
+      "slot": "amos_0086_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0156_liver",
+      "slot": "amos_0086_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0158_liver",
+      "slot": "amos_0086_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0159_liver",
+      "slot": "amos_0086_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0160_liver",
+      "slot": "amos_0086_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0161_liver",
+      "slot": "amos_0086_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0162_liver",
+      "slot": "amos_0086_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0166_liver",
+      "slot": "amos_0086_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0170_liver",
+      "slot": "amos_0086_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0171_liver",
+      "slot": "amos_0396_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0172_liver",
+      "slot": "amos_0396_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0173_liver",
+      "slot": "amos_0396_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0175_liver",
+      "slot": "amos_0086_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0177_liver",
+      "slot": "amos_0086_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0179_liver",
+      "slot": "amos_0086_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0180_liver",
+      "slot": "amos_0396_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0181_liver",
+      "slot": "amos_0086_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0184_liver",
+      "slot": "amos_0086_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0185_liver",
+      "slot": "amos_0086_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0186_liver",
+      "slot": "amos_0396_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0188_liver",
+      "slot": "amos_0086_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0189_liver",
+      "slot": "amos_0396_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0190_liver",
+      "slot": "amos_0086_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0191_liver",
+      "slot": "amos_0396_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0192_liver",
+      "slot": "amos_0086_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0193_liver",
+      "slot": "amos_0086_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0194_liver",
+      "slot": "amos_0396_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0195_liver",
+      "slot": "amos_0086_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0196_liver",
+      "slot": "amos_0086_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0197_liver",
+      "slot": "amos_0086_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0198_liver",
+      "slot": "amos_0086_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0199_liver",
+      "slot": "amos_0396_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0212_liver",
+      "slot": "amos_0086_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0214_liver",
+      "slot": "amos_0086_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0215_liver",
+      "slot": "amos_0086_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0217_liver",
+      "slot": "amos_0086_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0224_liver",
+      "slot": "amos_0086_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0225_liver",
+      "slot": "amos_0086_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0226_liver",
+      "slot": "amos_0086_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0230_liver",
+      "slot": "amos_0086_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0231_liver",
+      "slot": "amos_0086_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0235_liver",
+      "slot": "amos_0086_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0237_liver",
+      "slot": "amos_0086_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0239_liver",
+      "slot": "amos_0086_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0242_liver",
+      "slot": "amos_0086_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0245_liver",
+      "slot": "amos_0086_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0248_liver",
+      "slot": "amos_0086_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0249_liver",
+      "slot": "amos_0086_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0254_liver",
+      "slot": "amos_0086_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0259_liver",
+      "slot": "amos_0086_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0263_liver",
+      "slot": "amos_0086_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0264_liver",
+      "slot": "amos_0086_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0268_liver",
+      "slot": "amos_0086_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0272_liver",
+      "slot": "amos_0086_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0273_liver",
+      "slot": "amos_0086_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0274_liver",
+      "slot": "amos_0086_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0276_liver",
+      "slot": "amos_0086_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0279_liver",
+      "slot": "amos_0086_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0281_liver",
+      "slot": "amos_0086_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0282_liver",
+      "slot": "amos_0086_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0288_liver",
+      "slot": "amos_0086_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0294_liver",
+      "slot": "amos_0086_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0296_liver",
+      "slot": "amos_0086_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0297_liver",
+      "slot": "amos_0086_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0299_liver",
+      "slot": "amos_0086_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0301_liver",
+      "slot": "amos_0086_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0302_liver",
+      "slot": "amos_0086_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0307_liver",
+      "slot": "amos_0086_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0317_liver",
+      "slot": "amos_0086_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0320_liver",
+      "slot": "amos_0086_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0321_liver",
+      "slot": "amos_0086_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0330_liver",
+      "slot": "amos_0086_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0332_liver",
+      "slot": "amos_0086_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0336_liver",
+      "slot": "amos_0086_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0337_liver",
+      "slot": "amos_0086_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0341_liver",
+      "slot": "amos_0086_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0348_liver",
+      "slot": "amos_0086_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0349_liver",
+      "slot": "amos_0086_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0350_liver",
+      "slot": "amos_0086_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0351_liver",
+      "slot": "amos_0086_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0353_liver",
+      "slot": "amos_0086_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0358_liver",
+      "slot": "amos_0086_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0361_liver",
+      "slot": "amos_0396_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0362_liver",
+      "slot": "amos_0396_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0363_liver",
+      "slot": "amos_0396_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0364_liver",
+      "slot": "amos_0396_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0365_liver",
+      "slot": "amos_0396_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0366_liver",
+      "slot": "amos_0396_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0367_liver",
+      "slot": "amos_0396_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0368_liver",
+      "slot": "amos_0396_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0370_liver",
+      "slot": "amos_0396_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0371_liver",
+      "slot": "amos_0396_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0372_liver",
+      "slot": "amos_0396_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0373_liver",
+      "slot": "amos_0396_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0374_liver",
+      "slot": "amos_0396_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0376_liver",
+      "slot": "amos_0396_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0377_liver",
+      "slot": "amos_0396_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0378_liver",
+      "slot": "amos_0396_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0379_liver",
+      "slot": "amos_0396_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0380_liver",
+      "slot": "amos_0396_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0381_liver",
+      "slot": "amos_0396_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0383_liver",
+      "slot": "amos_0396_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0384_liver",
+      "slot": "amos_0396_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0385_liver",
+      "slot": "amos_0396_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0387_liver",
+      "slot": "amos_0396_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0388_liver",
+      "slot": "amos_0396_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0390_liver",
+      "slot": "amos_0396_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0391_liver",
+      "slot": "amos_0086_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0392_liver",
+      "slot": "amos_0396_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0395_liver",
+      "slot": "amos_0396_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0397_liver",
+      "slot": "amos_0396_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0398_liver",
+      "slot": "amos_0396_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0399_liver",
+      "slot": "amos_0396_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0400_liver",
+      "slot": "amos_0396_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0401_liver",
+      "slot": "amos_0396_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0402_liver",
+      "slot": "amos_0396_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0403_liver",
+      "slot": "amos_0396_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0404_liver",
+      "slot": "amos_0396_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0405_liver",
+      "slot": "amos_0396_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0406_liver",
+      "slot": "amos_0396_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0408_liver",
+      "slot": "amos_0396_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0409_liver",
+      "slot": "amos_0396_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0410_liver",
+      "slot": "amos_0396_liver",
+      "dataset": "AMOS_CT",
+      "organ": "liver",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0001_rkidney",
+      "slot": "amos_0396_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0004_rkidney",
+      "slot": "amos_0086_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0005_rkidney",
+      "slot": "amos_0396_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0006_rkidney",
+      "slot": "amos_0086_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0007_rkidney",
+      "slot": "amos_0396_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0008_rkidney",
+      "slot": "amos_0396_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0009_rkidney",
+      "slot": "amos_0086_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0010_rkidney",
+      "slot": "amos_0086_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0011_rkidney",
+      "slot": "amos_0086_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0014_rkidney",
+      "slot": "amos_0086_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0015_rkidney",
+      "slot": "amos_0396_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0016_rkidney",
+      "slot": "amos_0086_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0017_rkidney",
+      "slot": "amos_0086_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0019_rkidney",
+      "slot": "amos_0086_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0021_rkidney",
+      "slot": "amos_0086_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0022_rkidney",
+      "slot": "amos_0396_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0023_rkidney",
+      "slot": "amos_0086_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0024_rkidney",
+      "slot": "amos_0086_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0025_rkidney",
+      "slot": "amos_0086_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0027_rkidney",
+      "slot": "amos_0086_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0030_rkidney",
+      "slot": "amos_0086_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0033_rkidney",
+      "slot": "amos_0086_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0035_rkidney",
+      "slot": "amos_0086_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0036_rkidney",
+      "slot": "amos_0086_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0038_rkidney",
+      "slot": "amos_0086_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0042_rkidney",
+      "slot": "amos_0086_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0043_rkidney",
+      "slot": "amos_0086_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0044_rkidney",
+      "slot": "amos_0396_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0045_rkidney",
+      "slot": "amos_0396_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0047_rkidney",
+      "slot": "amos_0396_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0048_rkidney",
+      "slot": "amos_0396_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0049_rkidney",
+      "slot": "amos_0396_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0050_rkidney",
+      "slot": "amos_0396_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0052_rkidney",
+      "slot": "amos_0396_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0054_rkidney",
+      "slot": "amos_0396_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0056_rkidney",
+      "slot": "amos_0396_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0057_rkidney",
+      "slot": "amos_0396_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0058_rkidney",
+      "slot": "amos_0396_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0059_rkidney",
+      "slot": "amos_0086_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0060_rkidney",
+      "slot": "amos_0396_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0064_rkidney",
+      "slot": "amos_0086_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0066_rkidney",
+      "slot": "amos_0086_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0067_rkidney",
+      "slot": "amos_0086_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0069_rkidney",
+      "slot": "amos_0086_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0070_rkidney",
+      "slot": "amos_0396_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0071_rkidney",
+      "slot": "amos_0086_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0072_rkidney",
+      "slot": "amos_0396_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0075_rkidney",
+      "slot": "amos_0086_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0076_rkidney",
+      "slot": "amos_0396_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0077_rkidney",
+      "slot": "amos_0396_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0078_rkidney",
+      "slot": "amos_0086_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0079_rkidney",
+      "slot": "amos_0396_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0081_rkidney",
+      "slot": "amos_0396_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0083_rkidney",
+      "slot": "amos_0086_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0084_rkidney",
+      "slot": "amos_0086_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0088_rkidney",
+      "slot": "amos_0086_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0089_rkidney",
+      "slot": "amos_0086_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0092_rkidney",
+      "slot": "amos_0086_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0094_rkidney",
+      "slot": "amos_0086_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0097_rkidney",
+      "slot": "amos_0086_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0098_rkidney",
+      "slot": "amos_0086_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0099_rkidney",
+      "slot": "amos_0396_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0102_rkidney",
+      "slot": "amos_0396_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0103_rkidney",
+      "slot": "amos_0396_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0104_rkidney",
+      "slot": "amos_0086_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0105_rkidney",
+      "slot": "amos_0396_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0106_rkidney",
+      "slot": "amos_0396_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0109_rkidney",
+      "slot": "amos_0396_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0110_rkidney",
+      "slot": "amos_0086_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0111_rkidney",
+      "slot": "amos_0086_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0113_rkidney",
+      "slot": "amos_0396_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0115_rkidney",
+      "slot": "amos_0396_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0116_rkidney",
+      "slot": "amos_0086_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0117_rkidney",
+      "slot": "amos_0396_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0118_rkidney",
+      "slot": "amos_0086_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0119_rkidney",
+      "slot": "amos_0086_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0121_rkidney",
+      "slot": "amos_0086_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0124_rkidney",
+      "slot": "amos_0086_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0125_rkidney",
+      "slot": "amos_0396_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0126_rkidney",
+      "slot": "amos_0086_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0127_rkidney",
+      "slot": "amos_0086_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0128_rkidney",
+      "slot": "amos_0396_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0129_rkidney",
+      "slot": "amos_0086_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0131_rkidney",
+      "slot": "amos_0396_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0133_rkidney",
+      "slot": "amos_0396_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0134_rkidney",
+      "slot": "amos_0086_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0135_rkidney",
+      "slot": "amos_0086_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0137_rkidney",
+      "slot": "amos_0086_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0138_rkidney",
+      "slot": "amos_0086_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0140_rkidney",
+      "slot": "amos_0396_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0141_rkidney",
+      "slot": "amos_0086_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0142_rkidney",
+      "slot": "amos_0396_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0143_rkidney",
+      "slot": "amos_0396_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0147_rkidney",
+      "slot": "amos_0086_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0149_rkidney",
+      "slot": "amos_0086_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0150_rkidney",
+      "slot": "amos_0396_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0152_rkidney",
+      "slot": "amos_0086_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0153_rkidney",
+      "slot": "amos_0086_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0154_rkidney",
+      "slot": "amos_0086_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0156_rkidney",
+      "slot": "amos_0086_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0158_rkidney",
+      "slot": "amos_0086_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0159_rkidney",
+      "slot": "amos_0086_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0160_rkidney",
+      "slot": "amos_0086_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0161_rkidney",
+      "slot": "amos_0086_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0162_rkidney",
+      "slot": "amos_0086_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0166_rkidney",
+      "slot": "amos_0086_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0170_rkidney",
+      "slot": "amos_0086_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0171_rkidney",
+      "slot": "amos_0396_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0172_rkidney",
+      "slot": "amos_0396_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0173_rkidney",
+      "slot": "amos_0396_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0175_rkidney",
+      "slot": "amos_0086_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0177_rkidney",
+      "slot": "amos_0086_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0179_rkidney",
+      "slot": "amos_0086_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0180_rkidney",
+      "slot": "amos_0396_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0181_rkidney",
+      "slot": "amos_0086_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0184_rkidney",
+      "slot": "amos_0086_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0185_rkidney",
+      "slot": "amos_0086_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0186_rkidney",
+      "slot": "amos_0396_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0188_rkidney",
+      "slot": "amos_0086_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0189_rkidney",
+      "slot": "amos_0396_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0190_rkidney",
+      "slot": "amos_0086_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0191_rkidney",
+      "slot": "amos_0396_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0192_rkidney",
+      "slot": "amos_0086_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0193_rkidney",
+      "slot": "amos_0086_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0194_rkidney",
+      "slot": "amos_0396_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0195_rkidney",
+      "slot": "amos_0086_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0196_rkidney",
+      "slot": "amos_0086_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0197_rkidney",
+      "slot": "amos_0086_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0198_rkidney",
+      "slot": "amos_0086_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0199_rkidney",
+      "slot": "amos_0396_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0212_rkidney",
+      "slot": "amos_0086_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0214_rkidney",
+      "slot": "amos_0086_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0215_rkidney",
+      "slot": "amos_0086_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0217_rkidney",
+      "slot": "amos_0086_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0224_rkidney",
+      "slot": "amos_0086_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0225_rkidney",
+      "slot": "amos_0086_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0226_rkidney",
+      "slot": "amos_0086_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0230_rkidney",
+      "slot": "amos_0086_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0231_rkidney",
+      "slot": "amos_0086_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0235_rkidney",
+      "slot": "amos_0086_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0237_rkidney",
+      "slot": "amos_0086_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0239_rkidney",
+      "slot": "amos_0086_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0242_rkidney",
+      "slot": "amos_0086_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0245_rkidney",
+      "slot": "amos_0086_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0248_rkidney",
+      "slot": "amos_0086_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0249_rkidney",
+      "slot": "amos_0086_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0254_rkidney",
+      "slot": "amos_0086_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0259_rkidney",
+      "slot": "amos_0086_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0263_rkidney",
+      "slot": "amos_0086_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0264_rkidney",
+      "slot": "amos_0086_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0268_rkidney",
+      "slot": "amos_0086_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0272_rkidney",
+      "slot": "amos_0086_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0273_rkidney",
+      "slot": "amos_0086_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0274_rkidney",
+      "slot": "amos_0086_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0276_rkidney",
+      "slot": "amos_0086_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0279_rkidney",
+      "slot": "amos_0086_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0281_rkidney",
+      "slot": "amos_0086_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0282_rkidney",
+      "slot": "amos_0086_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0288_rkidney",
+      "slot": "amos_0086_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0294_rkidney",
+      "slot": "amos_0086_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0296_rkidney",
+      "slot": "amos_0086_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0297_rkidney",
+      "slot": "amos_0086_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0299_rkidney",
+      "slot": "amos_0086_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0301_rkidney",
+      "slot": "amos_0086_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0302_rkidney",
+      "slot": "amos_0086_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0307_rkidney",
+      "slot": "amos_0086_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0317_rkidney",
+      "slot": "amos_0086_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0320_rkidney",
+      "slot": "amos_0086_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0321_rkidney",
+      "slot": "amos_0086_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0330_rkidney",
+      "slot": "amos_0086_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0332_rkidney",
+      "slot": "amos_0086_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0336_rkidney",
+      "slot": "amos_0086_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0337_rkidney",
+      "slot": "amos_0086_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0341_rkidney",
+      "slot": "amos_0086_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0348_rkidney",
+      "slot": "amos_0086_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0349_rkidney",
+      "slot": "amos_0086_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0350_rkidney",
+      "slot": "amos_0086_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0351_rkidney",
+      "slot": "amos_0086_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0353_rkidney",
+      "slot": "amos_0086_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0358_rkidney",
+      "slot": "amos_0086_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0361_rkidney",
+      "slot": "amos_0396_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0362_rkidney",
+      "slot": "amos_0396_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0363_rkidney",
+      "slot": "amos_0396_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0364_rkidney",
+      "slot": "amos_0396_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0365_rkidney",
+      "slot": "amos_0396_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0366_rkidney",
+      "slot": "amos_0396_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0367_rkidney",
+      "slot": "amos_0396_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0368_rkidney",
+      "slot": "amos_0396_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0370_rkidney",
+      "slot": "amos_0396_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0371_rkidney",
+      "slot": "amos_0396_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0372_rkidney",
+      "slot": "amos_0396_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0373_rkidney",
+      "slot": "amos_0396_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0374_rkidney",
+      "slot": "amos_0396_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0376_rkidney",
+      "slot": "amos_0396_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0377_rkidney",
+      "slot": "amos_0396_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0378_rkidney",
+      "slot": "amos_0396_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0379_rkidney",
+      "slot": "amos_0396_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0380_rkidney",
+      "slot": "amos_0396_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0381_rkidney",
+      "slot": "amos_0396_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0383_rkidney",
+      "slot": "amos_0396_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0384_rkidney",
+      "slot": "amos_0396_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0385_rkidney",
+      "slot": "amos_0396_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0387_rkidney",
+      "slot": "amos_0396_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0388_rkidney",
+      "slot": "amos_0396_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0390_rkidney",
+      "slot": "amos_0396_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0391_rkidney",
+      "slot": "amos_0086_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0392_rkidney",
+      "slot": "amos_0396_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0395_rkidney",
+      "slot": "amos_0396_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0397_rkidney",
+      "slot": "amos_0396_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0398_rkidney",
+      "slot": "amos_0396_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0399_rkidney",
+      "slot": "amos_0396_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0400_rkidney",
+      "slot": "amos_0396_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0401_rkidney",
+      "slot": "amos_0396_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0402_rkidney",
+      "slot": "amos_0396_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0403_rkidney",
+      "slot": "amos_0396_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0404_rkidney",
+      "slot": "amos_0396_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0405_rkidney",
+      "slot": "amos_0396_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0406_rkidney",
+      "slot": "amos_0396_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0408_rkidney",
+      "slot": "amos_0396_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0409_rkidney",
+      "slot": "amos_0396_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0410_rkidney",
+      "slot": "amos_0396_rkidney",
+      "dataset": "AMOS_CT",
+      "organ": "rkidney",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0001_spleen",
+      "slot": "amos_0396_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0004_spleen",
+      "slot": "amos_0086_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0005_spleen",
+      "slot": "amos_0396_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0006_spleen",
+      "slot": "amos_0086_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0007_spleen",
+      "slot": "amos_0396_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0008_spleen",
+      "slot": "amos_0396_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0009_spleen",
+      "slot": "amos_0086_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0010_spleen",
+      "slot": "amos_0086_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0011_spleen",
+      "slot": "amos_0086_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0014_spleen",
+      "slot": "amos_0086_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0015_spleen",
+      "slot": "amos_0396_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0016_spleen",
+      "slot": "amos_0086_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0017_spleen",
+      "slot": "amos_0086_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0019_spleen",
+      "slot": "amos_0086_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0021_spleen",
+      "slot": "amos_0086_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0022_spleen",
+      "slot": "amos_0396_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0023_spleen",
+      "slot": "amos_0086_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0024_spleen",
+      "slot": "amos_0086_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0025_spleen",
+      "slot": "amos_0086_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0027_spleen",
+      "slot": "amos_0086_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0030_spleen",
+      "slot": "amos_0086_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0033_spleen",
+      "slot": "amos_0086_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0035_spleen",
+      "slot": "amos_0086_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0036_spleen",
+      "slot": "amos_0086_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0038_spleen",
+      "slot": "amos_0086_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0042_spleen",
+      "slot": "amos_0086_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0043_spleen",
+      "slot": "amos_0086_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0044_spleen",
+      "slot": "amos_0396_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0045_spleen",
+      "slot": "amos_0396_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0047_spleen",
+      "slot": "amos_0396_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0048_spleen",
+      "slot": "amos_0396_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0049_spleen",
+      "slot": "amos_0396_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0050_spleen",
+      "slot": "amos_0396_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0052_spleen",
+      "slot": "amos_0396_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0054_spleen",
+      "slot": "amos_0396_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0056_spleen",
+      "slot": "amos_0396_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0058_spleen",
+      "slot": "amos_0396_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0059_spleen",
+      "slot": "amos_0086_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0060_spleen",
+      "slot": "amos_0396_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0064_spleen",
+      "slot": "amos_0086_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0066_spleen",
+      "slot": "amos_0086_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0067_spleen",
+      "slot": "amos_0086_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0069_spleen",
+      "slot": "amos_0086_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0070_spleen",
+      "slot": "amos_0396_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0071_spleen",
+      "slot": "amos_0086_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0072_spleen",
+      "slot": "amos_0396_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0075_spleen",
+      "slot": "amos_0086_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0076_spleen",
+      "slot": "amos_0396_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0077_spleen",
+      "slot": "amos_0396_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0078_spleen",
+      "slot": "amos_0086_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0079_spleen",
+      "slot": "amos_0396_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0081_spleen",
+      "slot": "amos_0396_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0083_spleen",
+      "slot": "amos_0086_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0084_spleen",
+      "slot": "amos_0086_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0088_spleen",
+      "slot": "amos_0086_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0089_spleen",
+      "slot": "amos_0086_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0092_spleen",
+      "slot": "amos_0086_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0094_spleen",
+      "slot": "amos_0086_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0097_spleen",
+      "slot": "amos_0086_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0098_spleen",
+      "slot": "amos_0086_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0099_spleen",
+      "slot": "amos_0396_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0102_spleen",
+      "slot": "amos_0396_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0103_spleen",
+      "slot": "amos_0396_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0104_spleen",
+      "slot": "amos_0086_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0105_spleen",
+      "slot": "amos_0396_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0106_spleen",
+      "slot": "amos_0396_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0109_spleen",
+      "slot": "amos_0396_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0110_spleen",
+      "slot": "amos_0086_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0111_spleen",
+      "slot": "amos_0086_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0112_spleen",
+      "slot": "amos_0396_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0113_spleen",
+      "slot": "amos_0396_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0116_spleen",
+      "slot": "amos_0086_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0117_spleen",
+      "slot": "amos_0396_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0118_spleen",
+      "slot": "amos_0086_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0119_spleen",
+      "slot": "amos_0086_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0121_spleen",
+      "slot": "amos_0086_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0124_spleen",
+      "slot": "amos_0086_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0125_spleen",
+      "slot": "amos_0396_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0126_spleen",
+      "slot": "amos_0086_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0127_spleen",
+      "slot": "amos_0086_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0128_spleen",
+      "slot": "amos_0396_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0129_spleen",
+      "slot": "amos_0086_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0131_spleen",
+      "slot": "amos_0396_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0133_spleen",
+      "slot": "amos_0396_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0134_spleen",
+      "slot": "amos_0086_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0135_spleen",
+      "slot": "amos_0086_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0137_spleen",
+      "slot": "amos_0086_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0138_spleen",
+      "slot": "amos_0086_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0140_spleen",
+      "slot": "amos_0396_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0141_spleen",
+      "slot": "amos_0086_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0142_spleen",
+      "slot": "amos_0396_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0143_spleen",
+      "slot": "amos_0396_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0147_spleen",
+      "slot": "amos_0086_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0149_spleen",
+      "slot": "amos_0086_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0150_spleen",
+      "slot": "amos_0396_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0152_spleen",
+      "slot": "amos_0086_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0153_spleen",
+      "slot": "amos_0086_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0154_spleen",
+      "slot": "amos_0086_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0156_spleen",
+      "slot": "amos_0086_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0158_spleen",
+      "slot": "amos_0086_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0159_spleen",
+      "slot": "amos_0086_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0160_spleen",
+      "slot": "amos_0086_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0161_spleen",
+      "slot": "amos_0086_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0162_spleen",
+      "slot": "amos_0086_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0166_spleen",
+      "slot": "amos_0086_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0170_spleen",
+      "slot": "amos_0086_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0171_spleen",
+      "slot": "amos_0396_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0172_spleen",
+      "slot": "amos_0396_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0173_spleen",
+      "slot": "amos_0396_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0175_spleen",
+      "slot": "amos_0086_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0177_spleen",
+      "slot": "amos_0086_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0179_spleen",
+      "slot": "amos_0086_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0180_spleen",
+      "slot": "amos_0396_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0181_spleen",
+      "slot": "amos_0086_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0184_spleen",
+      "slot": "amos_0086_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0185_spleen",
+      "slot": "amos_0086_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0186_spleen",
+      "slot": "amos_0396_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0188_spleen",
+      "slot": "amos_0086_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0189_spleen",
+      "slot": "amos_0396_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0190_spleen",
+      "slot": "amos_0086_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0191_spleen",
+      "slot": "amos_0396_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0192_spleen",
+      "slot": "amos_0086_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0193_spleen",
+      "slot": "amos_0086_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0194_spleen",
+      "slot": "amos_0396_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0195_spleen",
+      "slot": "amos_0086_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0196_spleen",
+      "slot": "amos_0086_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0197_spleen",
+      "slot": "amos_0086_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0198_spleen",
+      "slot": "amos_0086_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0199_spleen",
+      "slot": "amos_0396_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0212_spleen",
+      "slot": "amos_0086_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0214_spleen",
+      "slot": "amos_0086_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0215_spleen",
+      "slot": "amos_0086_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0217_spleen",
+      "slot": "amos_0086_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0224_spleen",
+      "slot": "amos_0086_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0225_spleen",
+      "slot": "amos_0086_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0226_spleen",
+      "slot": "amos_0086_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0230_spleen",
+      "slot": "amos_0086_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0231_spleen",
+      "slot": "amos_0086_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0235_spleen",
+      "slot": "amos_0086_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0237_spleen",
+      "slot": "amos_0086_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0239_spleen",
+      "slot": "amos_0086_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0242_spleen",
+      "slot": "amos_0086_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0245_spleen",
+      "slot": "amos_0086_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0248_spleen",
+      "slot": "amos_0086_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0249_spleen",
+      "slot": "amos_0086_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0254_spleen",
+      "slot": "amos_0086_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0259_spleen",
+      "slot": "amos_0086_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0263_spleen",
+      "slot": "amos_0086_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0264_spleen",
+      "slot": "amos_0086_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0268_spleen",
+      "slot": "amos_0086_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0272_spleen",
+      "slot": "amos_0086_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0273_spleen",
+      "slot": "amos_0086_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0274_spleen",
+      "slot": "amos_0086_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0276_spleen",
+      "slot": "amos_0086_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0279_spleen",
+      "slot": "amos_0086_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0281_spleen",
+      "slot": "amos_0086_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0282_spleen",
+      "slot": "amos_0086_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0288_spleen",
+      "slot": "amos_0086_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0294_spleen",
+      "slot": "amos_0086_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0296_spleen",
+      "slot": "amos_0086_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0297_spleen",
+      "slot": "amos_0086_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0299_spleen",
+      "slot": "amos_0086_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0301_spleen",
+      "slot": "amos_0086_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0302_spleen",
+      "slot": "amos_0086_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0307_spleen",
+      "slot": "amos_0086_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0317_spleen",
+      "slot": "amos_0086_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0320_spleen",
+      "slot": "amos_0086_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0321_spleen",
+      "slot": "amos_0086_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0330_spleen",
+      "slot": "amos_0086_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0332_spleen",
+      "slot": "amos_0086_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0336_spleen",
+      "slot": "amos_0086_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0337_spleen",
+      "slot": "amos_0086_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0341_spleen",
+      "slot": "amos_0086_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0348_spleen",
+      "slot": "amos_0086_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0349_spleen",
+      "slot": "amos_0086_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0350_spleen",
+      "slot": "amos_0086_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0351_spleen",
+      "slot": "amos_0086_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0353_spleen",
+      "slot": "amos_0086_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0358_spleen",
+      "slot": "amos_0086_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0361_spleen",
+      "slot": "amos_0396_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0362_spleen",
+      "slot": "amos_0396_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0363_spleen",
+      "slot": "amos_0396_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0364_spleen",
+      "slot": "amos_0396_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0365_spleen",
+      "slot": "amos_0396_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0366_spleen",
+      "slot": "amos_0396_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0367_spleen",
+      "slot": "amos_0396_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0368_spleen",
+      "slot": "amos_0396_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0370_spleen",
+      "slot": "amos_0396_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0371_spleen",
+      "slot": "amos_0396_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0372_spleen",
+      "slot": "amos_0396_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0373_spleen",
+      "slot": "amos_0396_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0374_spleen",
+      "slot": "amos_0396_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0376_spleen",
+      "slot": "amos_0396_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0377_spleen",
+      "slot": "amos_0396_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0378_spleen",
+      "slot": "amos_0396_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0379_spleen",
+      "slot": "amos_0396_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0380_spleen",
+      "slot": "amos_0396_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0381_spleen",
+      "slot": "amos_0396_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0383_spleen",
+      "slot": "amos_0396_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0384_spleen",
+      "slot": "amos_0396_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0385_spleen",
+      "slot": "amos_0396_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0387_spleen",
+      "slot": "amos_0396_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0388_spleen",
+      "slot": "amos_0396_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0390_spleen",
+      "slot": "amos_0396_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0391_spleen",
+      "slot": "amos_0086_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct512"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0392_spleen",
+      "slot": "amos_0396_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0395_spleen",
+      "slot": "amos_0396_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0397_spleen",
+      "slot": "amos_0396_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0398_spleen",
+      "slot": "amos_0396_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0399_spleen",
+      "slot": "amos_0396_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0400_spleen",
+      "slot": "amos_0396_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0401_spleen",
+      "slot": "amos_0396_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0402_spleen",
+      "slot": "amos_0396_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0403_spleen",
+      "slot": "amos_0396_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0404_spleen",
+      "slot": "amos_0396_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0405_spleen",
+      "slot": "amos_0396_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0406_spleen",
+      "slot": "amos_0396_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0408_spleen",
+      "slot": "amos_0396_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0409_spleen",
+      "slot": "amos_0396_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_ct_0410_spleen",
+      "slot": "amos_0396_spleen",
+      "dataset": "AMOS_CT",
+      "organ": "spleen",
+      "protocol": "ct768"
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_mri_0507_liver",
+      "slot": "amos_0595_liver",
+      "dataset": "AMOS_MRI",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_mri_0508_liver",
+      "slot": "amos_0595_liver",
+      "dataset": "AMOS_MRI",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_mri_0510_liver",
+      "slot": "amos_0595_liver",
+      "dataset": "AMOS_MRI",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_mri_0514_liver",
+      "slot": "amos_0595_liver",
+      "dataset": "AMOS_MRI",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_mri_0517_liver",
+      "slot": "amos_0595_liver",
+      "dataset": "AMOS_MRI",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_mri_0518_liver",
+      "slot": "amos_0595_liver",
+      "dataset": "AMOS_MRI",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_mri_0522_liver",
+      "slot": "amos_0595_liver",
+      "dataset": "AMOS_MRI",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_mri_0530_liver",
+      "slot": "amos_0595_liver",
+      "dataset": "AMOS_MRI",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_mri_0532_liver",
+      "slot": "amos_0595_liver",
+      "dataset": "AMOS_MRI",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_mri_0538_liver",
+      "slot": "amos_0595_liver",
+      "dataset": "AMOS_MRI",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_mri_0540_liver",
+      "slot": "amos_0595_liver",
+      "dataset": "AMOS_MRI",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_mri_0541_liver",
+      "slot": "amos_0595_liver",
+      "dataset": "AMOS_MRI",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_mri_0548_liver",
+      "slot": "amos_0595_liver",
+      "dataset": "AMOS_MRI",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_mri_0551_liver",
+      "slot": "amos_0595_liver",
+      "dataset": "AMOS_MRI",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_mri_0554_liver",
+      "slot": "amos_0595_liver",
+      "dataset": "AMOS_MRI",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_mri_0555_liver",
+      "slot": "amos_0595_liver",
+      "dataset": "AMOS_MRI",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_mri_0557_liver",
+      "slot": "amos_0595_liver",
+      "dataset": "AMOS_MRI",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_mri_0558_liver",
+      "slot": "amos_0595_liver",
+      "dataset": "AMOS_MRI",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_mri_0570_liver",
+      "slot": "amos_0595_liver",
+      "dataset": "AMOS_MRI",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_mri_0571_liver",
+      "slot": "amos_0595_liver",
+      "dataset": "AMOS_MRI",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_mri_0578_liver",
+      "slot": "amos_0595_liver",
+      "dataset": "AMOS_MRI",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_mri_0580_liver",
+      "slot": "amos_0595_liver",
+      "dataset": "AMOS_MRI",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_mri_0582_liver",
+      "slot": "amos_0595_liver",
+      "dataset": "AMOS_MRI",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_mri_0583_liver",
+      "slot": "amos_0595_liver",
+      "dataset": "AMOS_MRI",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_mri_0584_liver",
+      "slot": "amos_0595_liver",
+      "dataset": "AMOS_MRI",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_mri_0585_liver",
+      "slot": "amos_0595_liver",
+      "dataset": "AMOS_MRI",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_mri_0586_liver",
+      "slot": "amos_0595_liver",
+      "dataset": "AMOS_MRI",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_mri_0587_liver",
+      "slot": "amos_0595_liver",
+      "dataset": "AMOS_MRI",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_mri_0588_liver",
+      "slot": "amos_0595_liver",
+      "dataset": "AMOS_MRI",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_mri_0589_liver",
+      "slot": "amos_0595_liver",
+      "dataset": "AMOS_MRI",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_mri_0590_liver",
+      "slot": "amos_0595_liver",
+      "dataset": "AMOS_MRI",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_mri_0591_liver",
+      "slot": "amos_0595_liver",
+      "dataset": "AMOS_MRI",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_mri_0592_liver",
+      "slot": "amos_0595_liver",
+      "dataset": "AMOS_MRI",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_mri_0593_liver",
+      "slot": "amos_0595_liver",
+      "dataset": "AMOS_MRI",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_mri_0594_liver",
+      "slot": "amos_0595_liver",
+      "dataset": "AMOS_MRI",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_mri_0596_liver",
+      "slot": "amos_0595_liver",
+      "dataset": "AMOS_MRI",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_mri_0597_liver",
+      "slot": "amos_0595_liver",
+      "dataset": "AMOS_MRI",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_mri_0599_liver",
+      "slot": "amos_0595_liver",
+      "dataset": "AMOS_MRI",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "amos_mri_0600_liver",
+      "slot": "amos_0595_liver",
+      "dataset": "AMOS_MRI",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "ct_lits_0",
+      "slot": "liver_8",
+      "dataset": "LiTS",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "ct_lits_1",
+      "slot": "liver_8",
+      "dataset": "LiTS",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "ct_lits_10",
+      "slot": "liver_8",
+      "dataset": "LiTS",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "ct_lits_100",
+      "slot": "liver_28",
+      "dataset": "LiTS",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "ct_lits_101",
+      "slot": "liver_28",
+      "dataset": "LiTS",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "ct_lits_102",
+      "slot": "liver_28",
+      "dataset": "LiTS",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "ct_lits_103",
+      "slot": "liver_28",
+      "dataset": "LiTS",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "ct_lits_104",
+      "slot": "liver_28",
+      "dataset": "LiTS",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "ct_lits_105",
+      "slot": "liver_28",
+      "dataset": "LiTS",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "ct_lits_106",
+      "slot": "liver_28",
+      "dataset": "LiTS",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "ct_lits_107",
+      "slot": "liver_28",
+      "dataset": "LiTS",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "ct_lits_108",
+      "slot": "liver_28",
+      "dataset": "LiTS",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "ct_lits_109",
+      "slot": "liver_28",
+      "dataset": "LiTS",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "ct_lits_11",
+      "slot": "liver_8",
+      "dataset": "LiTS",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "ct_lits_110",
+      "slot": "liver_28",
+      "dataset": "LiTS",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "ct_lits_111",
+      "slot": "liver_28",
+      "dataset": "LiTS",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "ct_lits_112",
+      "slot": "liver_28",
+      "dataset": "LiTS",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "ct_lits_113",
+      "slot": "liver_28",
+      "dataset": "LiTS",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "ct_lits_114",
+      "slot": "liver_28",
+      "dataset": "LiTS",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "ct_lits_115",
+      "slot": "liver_28",
+      "dataset": "LiTS",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "ct_lits_116",
+      "slot": "liver_28",
+      "dataset": "LiTS",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "ct_lits_117",
+      "slot": "liver_28",
+      "dataset": "LiTS",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "ct_lits_118",
+      "slot": "liver_28",
+      "dataset": "LiTS",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "ct_lits_119",
+      "slot": "liver_28",
+      "dataset": "LiTS",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "ct_lits_12",
+      "slot": "liver_8",
+      "dataset": "LiTS",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "ct_lits_120",
+      "slot": "liver_28",
+      "dataset": "LiTS",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "ct_lits_121",
+      "slot": "liver_28",
+      "dataset": "LiTS",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "ct_lits_122",
+      "slot": "liver_28",
+      "dataset": "LiTS",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "ct_lits_123",
+      "slot": "liver_28",
+      "dataset": "LiTS",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "ct_lits_124",
+      "slot": "liver_28",
+      "dataset": "LiTS",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "ct_lits_125",
+      "slot": "liver_28",
+      "dataset": "LiTS",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "ct_lits_126",
+      "slot": "liver_28",
+      "dataset": "LiTS",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "ct_lits_127",
+      "slot": "liver_28",
+      "dataset": "LiTS",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "ct_lits_128",
+      "slot": "liver_28",
+      "dataset": "LiTS",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "ct_lits_129",
+      "slot": "liver_28",
+      "dataset": "LiTS",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "ct_lits_13",
+      "slot": "liver_8",
+      "dataset": "LiTS",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "ct_lits_130",
+      "slot": "liver_28",
+      "dataset": "LiTS",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "ct_lits_14",
+      "slot": "liver_8",
+      "dataset": "LiTS",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "ct_lits_15",
+      "slot": "liver_8",
+      "dataset": "LiTS",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "ct_lits_16",
+      "slot": "liver_8",
+      "dataset": "LiTS",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "ct_lits_17",
+      "slot": "liver_8",
+      "dataset": "LiTS",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "ct_lits_18",
+      "slot": "liver_8",
+      "dataset": "LiTS",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "ct_lits_19",
+      "slot": "liver_8",
+      "dataset": "LiTS",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "ct_lits_2",
+      "slot": "liver_8",
+      "dataset": "LiTS",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "ct_lits_20",
+      "slot": "liver_8",
+      "dataset": "LiTS",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "ct_lits_21",
+      "slot": "liver_8",
+      "dataset": "LiTS",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "ct_lits_22",
+      "slot": "liver_8",
+      "dataset": "LiTS",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "ct_lits_23",
+      "slot": "liver_8",
+      "dataset": "LiTS",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "ct_lits_24",
+      "slot": "liver_8",
+      "dataset": "LiTS",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "ct_lits_25",
+      "slot": "liver_8",
+      "dataset": "LiTS",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "ct_lits_26",
+      "slot": "liver_8",
+      "dataset": "LiTS",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "ct_lits_27",
+      "slot": "liver_8",
+      "dataset": "LiTS",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "ct_lits_29",
+      "slot": "liver_28",
+      "dataset": "LiTS",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "ct_lits_3",
+      "slot": "liver_8",
+      "dataset": "LiTS",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "ct_lits_30",
+      "slot": "liver_28",
+      "dataset": "LiTS",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "ct_lits_31",
+      "slot": "liver_28",
+      "dataset": "LiTS",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "ct_lits_32",
+      "slot": "liver_28",
+      "dataset": "LiTS",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "ct_lits_33",
+      "slot": "liver_28",
+      "dataset": "LiTS",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "ct_lits_34",
+      "slot": "liver_28",
+      "dataset": "LiTS",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "ct_lits_35",
+      "slot": "liver_28",
+      "dataset": "LiTS",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "ct_lits_36",
+      "slot": "liver_28",
+      "dataset": "LiTS",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "ct_lits_37",
+      "slot": "liver_28",
+      "dataset": "LiTS",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "ct_lits_38",
+      "slot": "liver_28",
+      "dataset": "LiTS",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "ct_lits_39",
+      "slot": "liver_28",
+      "dataset": "LiTS",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "ct_lits_4",
+      "slot": "liver_8",
+      "dataset": "LiTS",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "ct_lits_40",
+      "slot": "liver_28",
+      "dataset": "LiTS",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "ct_lits_41",
+      "slot": "liver_28",
+      "dataset": "LiTS",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "ct_lits_42",
+      "slot": "liver_28",
+      "dataset": "LiTS",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "ct_lits_43",
+      "slot": "liver_28",
+      "dataset": "LiTS",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "ct_lits_44",
+      "slot": "liver_28",
+      "dataset": "LiTS",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "ct_lits_45",
+      "slot": "liver_28",
+      "dataset": "LiTS",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "ct_lits_46",
+      "slot": "liver_28",
+      "dataset": "LiTS",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "ct_lits_47",
+      "slot": "liver_28",
+      "dataset": "LiTS",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "ct_lits_48",
+      "slot": "liver_28",
+      "dataset": "LiTS",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "ct_lits_49",
+      "slot": "liver_28",
+      "dataset": "LiTS",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "ct_lits_5",
+      "slot": "liver_8",
+      "dataset": "LiTS",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "ct_lits_50",
+      "slot": "liver_28",
+      "dataset": "LiTS",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "ct_lits_51",
+      "slot": "liver_28",
+      "dataset": "LiTS",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "ct_lits_52",
+      "slot": "liver_28",
+      "dataset": "LiTS",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "ct_lits_53",
+      "slot": "liver_28",
+      "dataset": "LiTS",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "ct_lits_54",
+      "slot": "liver_28",
+      "dataset": "LiTS",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "ct_lits_55",
+      "slot": "liver_28",
+      "dataset": "LiTS",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "ct_lits_56",
+      "slot": "liver_28",
+      "dataset": "LiTS",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "ct_lits_57",
+      "slot": "liver_28",
+      "dataset": "LiTS",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "ct_lits_58",
+      "slot": "liver_28",
+      "dataset": "LiTS",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "ct_lits_59",
+      "slot": "liver_28",
+      "dataset": "LiTS",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "ct_lits_6",
+      "slot": "liver_8",
+      "dataset": "LiTS",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "ct_lits_60",
+      "slot": "liver_28",
+      "dataset": "LiTS",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "ct_lits_61",
+      "slot": "liver_28",
+      "dataset": "LiTS",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "ct_lits_62",
+      "slot": "liver_28",
+      "dataset": "LiTS",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "ct_lits_63",
+      "slot": "liver_28",
+      "dataset": "LiTS",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "ct_lits_64",
+      "slot": "liver_28",
+      "dataset": "LiTS",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "ct_lits_65",
+      "slot": "liver_28",
+      "dataset": "LiTS",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "ct_lits_66",
+      "slot": "liver_28",
+      "dataset": "LiTS",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "ct_lits_67",
+      "slot": "liver_28",
+      "dataset": "LiTS",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "ct_lits_68",
+      "slot": "liver_28",
+      "dataset": "LiTS",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "ct_lits_69",
+      "slot": "liver_28",
+      "dataset": "LiTS",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "ct_lits_7",
+      "slot": "liver_8",
+      "dataset": "LiTS",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "ct_lits_70",
+      "slot": "liver_28",
+      "dataset": "LiTS",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "ct_lits_71",
+      "slot": "liver_28",
+      "dataset": "LiTS",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "ct_lits_72",
+      "slot": "liver_28",
+      "dataset": "LiTS",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "ct_lits_73",
+      "slot": "liver_28",
+      "dataset": "LiTS",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "ct_lits_74",
+      "slot": "liver_28",
+      "dataset": "LiTS",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "ct_lits_75",
+      "slot": "liver_28",
+      "dataset": "LiTS",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "ct_lits_76",
+      "slot": "liver_28",
+      "dataset": "LiTS",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "ct_lits_77",
+      "slot": "liver_28",
+      "dataset": "LiTS",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "ct_lits_78",
+      "slot": "liver_28",
+      "dataset": "LiTS",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "ct_lits_79",
+      "slot": "liver_28",
+      "dataset": "LiTS",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "ct_lits_80",
+      "slot": "liver_28",
+      "dataset": "LiTS",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "ct_lits_81",
+      "slot": "liver_28",
+      "dataset": "LiTS",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "ct_lits_82",
+      "slot": "liver_28",
+      "dataset": "LiTS",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "ct_lits_83",
+      "slot": "liver_28",
+      "dataset": "LiTS",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "ct_lits_84",
+      "slot": "liver_28",
+      "dataset": "LiTS",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "ct_lits_85",
+      "slot": "liver_28",
+      "dataset": "LiTS",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "ct_lits_86",
+      "slot": "liver_28",
+      "dataset": "LiTS",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "ct_lits_87",
+      "slot": "liver_28",
+      "dataset": "LiTS",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "ct_lits_88",
+      "slot": "liver_28",
+      "dataset": "LiTS",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "ct_lits_89",
+      "slot": "liver_28",
+      "dataset": "LiTS",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "ct_lits_9",
+      "slot": "liver_8",
+      "dataset": "LiTS",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "ct_lits_90",
+      "slot": "liver_28",
+      "dataset": "LiTS",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "ct_lits_91",
+      "slot": "liver_28",
+      "dataset": "LiTS",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "ct_lits_92",
+      "slot": "liver_28",
+      "dataset": "LiTS",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "ct_lits_93",
+      "slot": "liver_28",
+      "dataset": "LiTS",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "ct_lits_94",
+      "slot": "liver_28",
+      "dataset": "LiTS",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "ct_lits_95",
+      "slot": "liver_28",
+      "dataset": "LiTS",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "ct_lits_96",
+      "slot": "liver_28",
+      "dataset": "LiTS",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "ct_lits_97",
+      "slot": "liver_28",
+      "dataset": "LiTS",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "ct_lits_98",
+      "slot": "liver_28",
+      "dataset": "LiTS",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "abdomen",
+      "case_id": "ct_lits_99",
+      "slot": "liver_28",
+      "dataset": "LiTS",
+      "organ": "liver",
+      "protocol": ""
+    },
+    {
+      "kind": "mmwhs_vol",
+      "vol": "mr_train_1001",
+      "csv_case_ids": [
+        "ct_lits_5081",
+        "ct_lits_5082",
+        "ct_lits_5083"
+      ],
+      "slot": "mmwhs"
+    },
+    {
+      "kind": "mmwhs_vol",
+      "vol": "mr_train_1002",
+      "csv_case_ids": [
+        "ct_lits_5084",
+        "ct_lits_5085",
+        "ct_lits_5086"
+      ],
+      "slot": "mmwhs"
+    },
+    {
+      "kind": "mmwhs_vol",
+      "vol": "mr_train_1003",
+      "csv_case_ids": [
+        "ct_lits_5087",
+        "ct_lits_5088",
+        "ct_lits_5089"
+      ],
+      "slot": "mmwhs"
+    },
+    {
+      "kind": "mmwhs_vol",
+      "vol": "mr_train_1004",
+      "csv_case_ids": [
+        "ct_lits_5090",
+        "ct_lits_5091",
+        "ct_lits_5092"
+      ],
+      "slot": "mmwhs"
+    },
+    {
+      "kind": "mmwhs_vol",
+      "vol": "mr_train_1005",
+      "csv_case_ids": [
+        "ct_lits_5093",
+        "ct_lits_5094",
+        "ct_lits_5095"
+      ],
+      "slot": "mmwhs"
+    },
+    {
+      "kind": "mmwhs_vol",
+      "vol": "mr_train_1006",
+      "csv_case_ids": [
+        "ct_lits_5096",
+        "ct_lits_5097",
+        "ct_lits_5098"
+      ],
+      "slot": "mmwhs"
+    },
+    {
+      "kind": "mmwhs_vol",
+      "vol": "mr_train_1007",
+      "csv_case_ids": [
+        "ct_lits_5099",
+        "ct_lits_5100",
+        "ct_lits_5101"
+      ],
+      "slot": "mmwhs"
+    },
+    {
+      "kind": "mmwhs_vol",
+      "vol": "mr_train_1008",
+      "csv_case_ids": [
+        "ct_lits_5102",
+        "ct_lits_5103",
+        "ct_lits_5104"
+      ],
+      "slot": "mmwhs"
+    },
+    {
+      "kind": "mmwhs_vol",
+      "vol": "mr_train_1009",
+      "csv_case_ids": [
+        "ct_lits_5105",
+        "ct_lits_5106",
+        "ct_lits_5107"
+      ],
+      "slot": "mmwhs"
+    },
+    {
+      "kind": "mmwhs_vol",
+      "vol": "mr_train_1010",
+      "csv_case_ids": [
+        "ct_lits_5108",
+        "ct_lits_5109",
+        "ct_lits_5110"
+      ],
+      "slot": "mmwhs"
+    },
+    {
+      "kind": "mmwhs_vol",
+      "vol": "mr_train_1011",
+      "csv_case_ids": [
+        "ct_lits_5111",
+        "ct_lits_5112",
+        "ct_lits_5113"
+      ],
+      "slot": "mmwhs"
+    },
+    {
+      "kind": "mmwhs_vol",
+      "vol": "mr_train_1012",
+      "csv_case_ids": [
+        "ct_lits_5114",
+        "ct_lits_5115",
+        "ct_lits_5116"
+      ],
+      "slot": "mmwhs"
+    },
+    {
+      "kind": "mmwhs_vol",
+      "vol": "mr_train_1013",
+      "csv_case_ids": [
+        "ct_lits_5117",
+        "ct_lits_5118",
+        "ct_lits_5119"
+      ],
+      "slot": "mmwhs"
+    },
+    {
+      "kind": "mmwhs_vol",
+      "vol": "mr_train_1014",
+      "csv_case_ids": [
+        "ct_lits_5120",
+        "ct_lits_5121",
+        "ct_lits_5122"
+      ],
+      "slot": "mmwhs"
+    },
+    {
+      "kind": "mmwhs_vol",
+      "vol": "mr_train_1015",
+      "csv_case_ids": [
+        "ct_lits_5123",
+        "ct_lits_5124",
+        "ct_lits_5125"
+      ],
+      "slot": "mmwhs"
+    },
+    {
+      "kind": "mmwhs_vol",
+      "vol": "mr_train_1016",
+      "csv_case_ids": [
+        "ct_lits_5126",
+        "ct_lits_5127",
+        "ct_lits_5128"
+      ],
+      "slot": "mmwhs"
+    },
+    {
+      "kind": "mmwhs_vol",
+      "vol": "mr_train_1017",
+      "csv_case_ids": [
+        "ct_lits_5129",
+        "ct_lits_5130",
+        "ct_lits_5131"
+      ],
+      "slot": "mmwhs"
+    }
+  ],
+  "notes": "Job list copied from official t411 new_mbz2 queue; inference uses new_mbz3 pack and shared-TS with-TTA window."
+}

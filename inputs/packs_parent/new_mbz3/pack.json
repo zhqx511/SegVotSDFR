@@ -1,0 +1,400 @@
+{
+  "name": "new_mbz3",
+  "scheme": "sax2d_GT_dilate4_pad16__other_arms_unchanged_from_new_mbz2",
+  "updated": "2026-11-19T20:17:27+08:00",
+  "sax2d_roi": "GT_dilate4_pad16",
+  "sax3d_lax_train_roi": "GT_dilate4_pad16  # training unchanged; weights identical to new_mbz1",
+  "infer": "one TotalSeg dilate4+pad16 window shared by SAX2D, SAX3D, LAX2D and LAX3D; LAX = same crop → cor (1,0,2) / sag (2,1,0) → cube 480 header 1 mm",
+  "sax2d_map": {
+    "mmwhs": 450,
+    "liver_8": 451,
+    "liver_28": 452,
+    "amos_0086_liver": 453,
+    "amos_0086_spleen": 454,
+    "amos_0086_rkidney": 455,
+    "amos_0396_liver": 456,
+    "amos_0396_spleen": 457,
+    "amos_0396_rkidney": 458,
+    "amos_0595_liver": 459
+  },
+  "sax2d_ready_count": 10,
+  "sax2d_pending": [],
+  "four_arm_ready_count": 10,
+  "liver_8_sax2d_ready": true,
+  "liver_8_gt_arms_ready": true,
+  "liver_8_four_arm_ready": true,
+  "arms": {
+    "mmwhs": {
+      "sax2d": {
+        "dataset": 460,
+        "cfg": "2d",
+        "path": "/data/zhengquanxin/t302u_repro_new_mbz3_stage2_v71_20261211/weights/data/t391_cascade/new_mbz3/nnUNet_results/Dataset460_MBZ3_MMWHS_SAX_GTCROP/nnUNetTrainerDA5_250epochs__nnUNetPlans__2d",
+        "checkpoint_final": "/data/zhengquanxin/t302u_repro_new_mbz3_stage2_v71_20261211/weights/data/t391_cascade/new_mbz3/nnUNet_results/Dataset460_MBZ3_MMWHS_SAX_GTCROP/nnUNetTrainerDA5_250epochs__nnUNetPlans__2d/fold_0/checkpoint_final.pth",
+        "status": "ready",
+        "window": "GT_dilate4_pad16",
+        "source_crop": "Dataset401_CASCADE_MMWHS_SAX_GTCROP"
+      },
+      "sax3d": {
+        "dataset": 401,
+        "cfg": "3d_fullres",
+        "path": "/data/zhengquanxin/t302u_repro_new_mbz3_stage2_v71_20261211/weights/data/t391_cascade/nnUNet_results/Dataset401_CASCADE_MMWHS_SAX_GTCROP/nnUNetTrainerDA5_250epochs__nnUNetPlans__3d_fullres",
+        "checkpoint_final": "/data/zhengquanxin/t302u_repro_new_mbz3_stage2_v71_20261211/weights/data/t391_cascade/nnUNet_results/Dataset401_CASCADE_MMWHS_SAX_GTCROP/nnUNetTrainerDA5_250epochs__nnUNetPlans__3d_fullres/fold_0/checkpoint_final.pth",
+        "status": "ready",
+        "final_mtime": "2026-11-10T00:40:22+08:00"
+      },
+      "lax2d": {
+        "dataset": 402,
+        "cfg": "2d",
+        "path": "/data/zhengquanxin/t302u_repro_new_mbz3_stage2_v71_20261211/weights/data/t391_cascade/nnUNet_results/Dataset402_CASCADE_MMWHS_LAX_GTCROP/nnUNetTrainerDA5_250epochs__nnUNetPlans__2d",
+        "checkpoint_final": "/data/zhengquanxin/t302u_repro_new_mbz3_stage2_v71_20261211/weights/data/t391_cascade/nnUNet_results/Dataset402_CASCADE_MMWHS_LAX_GTCROP/nnUNetTrainerDA5_250epochs__nnUNetPlans__2d/fold_0/checkpoint_final.pth",
+        "status": "ready",
+        "final_mtime": "2026-11-09T21:52:39+08:00"
+      },
+      "lax3d": {
+        "dataset": 402,
+        "cfg": "3d_fullres",
+        "path": "/data/zhengquanxin/t302u_repro_new_mbz3_stage2_v71_20261211/weights/data/t391_cascade/nnUNet_results/Dataset402_CASCADE_MMWHS_LAX_GTCROP/nnUNetTrainerDA5_250epochs__nnUNetPlans__3d_fullres",
+        "checkpoint_final": "/data/zhengquanxin/t302u_repro_new_mbz3_stage2_v71_20261211/weights/data/t391_cascade/nnUNet_results/Dataset402_CASCADE_MMWHS_LAX_GTCROP/nnUNetTrainerDA5_250epochs__nnUNetPlans__3d_fullres/fold_0/checkpoint_final.pth",
+        "status": "ready",
+        "final_mtime": "2026-11-10T01:02:27+08:00"
+      }
+    },
+    "liver_8": {
+      "sax2d": {
+        "dataset": 461,
+        "cfg": "2d",
+        "path": "/data/zhengquanxin/t302u_repro_new_mbz3_stage2_v71_20261211/weights/data/t391_cascade/new_mbz3/nnUNet_results/Dataset461_MBZ3_LITS8_SAX_GTCROP/nnUNetTrainerDA5_250epochs__nnUNetPlans__2d",
+        "checkpoint_final": "/data/zhengquanxin/t302u_repro_new_mbz3_stage2_v71_20261211/weights/data/t391_cascade/new_mbz3/nnUNet_results/Dataset461_MBZ3_LITS8_SAX_GTCROP/nnUNetTrainerDA5_250epochs__nnUNetPlans__2d/fold_0/checkpoint_final.pth",
+        "status": "ready",
+        "window": "GT_dilate4_pad16",
+        "source_crop": "Dataset411_CASCADE_LITS8_SAX_GTCROP"
+      },
+      "sax3d": {
+        "dataset": 411,
+        "cfg": "3d_fullres",
+        "path": "/data/zhengquanxin/t302u_repro_new_mbz3_stage2_v71_20261211/weights/data/t391_cascade/nnUNet_results/Dataset411_CASCADE_LITS8_SAX_GTCROP/nnUNetTrainerDA5_250epochs__nnUNetPlans__3d_fullres",
+        "checkpoint_final": "/data/zhengquanxin/t302u_repro_new_mbz3_stage2_v71_20261211/weights/data/t391_cascade/nnUNet_results/Dataset411_CASCADE_LITS8_SAX_GTCROP/nnUNetTrainerDA5_250epochs__nnUNetPlans__3d_fullres/fold_0/checkpoint_final.pth",
+        "status": "ready",
+        "final_mtime": "2026-11-09T22:34:47+08:00"
+      },
+      "lax2d": {
+        "dataset": 412,
+        "cfg": "2d",
+        "path": "/data/zhengquanxin/t302u_repro_new_mbz3_stage2_v71_20261211/weights/data/t391_cascade/nnUNet_results/Dataset412_CASCADE_LITS8_LAX_GTCROP/nnUNetTrainerDA5_250epochs__nnUNetPlans__2d",
+        "checkpoint_final": "/data/zhengquanxin/t302u_repro_new_mbz3_stage2_v71_20261211/weights/data/t391_cascade/nnUNet_results/Dataset412_CASCADE_LITS8_LAX_GTCROP/nnUNetTrainerDA5_250epochs__nnUNetPlans__2d/fold_0/checkpoint_final.pth",
+        "status": "ready",
+        "final_mtime": "2026-11-09T20:17:26+08:00"
+      },
+      "lax3d": {
+        "dataset": 412,
+        "cfg": "3d_fullres",
+        "path": "/data/zhengquanxin/t302u_repro_new_mbz3_stage2_v71_20261211/weights/data/t391_cascade/nnUNet_results/Dataset412_CASCADE_LITS8_LAX_GTCROP/nnUNetTrainerDA5_250epochs__nnUNetPlans__3d_fullres",
+        "checkpoint_final": "/data/zhengquanxin/t302u_repro_new_mbz3_stage2_v71_20261211/weights/data/t391_cascade/nnUNet_results/Dataset412_CASCADE_LITS8_LAX_GTCROP/nnUNetTrainerDA5_250epochs__nnUNetPlans__3d_fullres/fold_0/checkpoint_final.pth",
+        "status": "ready",
+        "final_mtime": "2026-11-09T22:16:58+08:00"
+      }
+    },
+    "liver_28": {
+      "sax2d": {
+        "dataset": 462,
+        "cfg": "2d",
+        "path": "/data/zhengquanxin/t302u_repro_new_mbz3_stage2_v71_20261211/weights/data/t391_cascade/new_mbz3/nnUNet_results/Dataset462_MBZ3_LITS28_SAX_GTCROP/nnUNetTrainerDA5_250epochs__nnUNetPlans__2d",
+        "checkpoint_final": "/data/zhengquanxin/t302u_repro_new_mbz3_stage2_v71_20261211/weights/data/t391_cascade/new_mbz3/nnUNet_results/Dataset462_MBZ3_LITS28_SAX_GTCROP/nnUNetTrainerDA5_250epochs__nnUNetPlans__2d/fold_0/checkpoint_final.pth",
+        "status": "ready",
+        "window": "GT_dilate4_pad16",
+        "source_crop": "Dataset414_CASCADE_LITS28_SAX_GTCROP"
+      },
+      "sax3d": {
+        "dataset": 414,
+        "cfg": "3d_fullres",
+        "path": "/data/zhengquanxin/t302u_repro_new_mbz3_stage2_v71_20261211/weights/data/t391_cascade/nnUNet_results/Dataset414_CASCADE_LITS28_SAX_GTCROP/nnUNetTrainerDA5_250epochs__nnUNetPlans__3d_fullres",
+        "checkpoint_final": "/data/zhengquanxin/t302u_repro_new_mbz3_stage2_v71_20261211/weights/data/t391_cascade/nnUNet_results/Dataset414_CASCADE_LITS28_SAX_GTCROP/nnUNetTrainerDA5_250epochs__nnUNetPlans__3d_fullres/fold_0/checkpoint_final.pth",
+        "status": "ready",
+        "final_mtime": "2026-11-09T21:36:11+08:00"
+      },
+      "lax2d": {
+        "dataset": 415,
+        "cfg": "2d",
+        "path": "/data/zhengquanxin/t302u_repro_new_mbz3_stage2_v71_20261211/weights/data/t391_cascade/nnUNet_results/Dataset415_CASCADE_LITS28_LAX_GTCROP/nnUNetTrainerDA5_250epochs__nnUNetPlans__2d",
+        "checkpoint_final": "/data/zhengquanxin/t302u_repro_new_mbz3_stage2_v71_20261211/weights/data/t391_cascade/nnUNet_results/Dataset415_CASCADE_LITS28_LAX_GTCROP/nnUNetTrainerDA5_250epochs__nnUNetPlans__2d/fold_0/checkpoint_final.pth",
+        "status": "ready",
+        "final_mtime": "2026-11-09T20:58:16+08:00"
+      },
+      "lax3d": {
+        "dataset": 415,
+        "cfg": "3d_fullres",
+        "path": "/data/zhengquanxin/t302u_repro_new_mbz3_stage2_v71_20261211/weights/data/t391_cascade/nnUNet_results/Dataset415_CASCADE_LITS28_LAX_GTCROP/nnUNetTrainerDA5_250epochs__nnUNetPlans__3d_fullres",
+        "checkpoint_final": "/data/zhengquanxin/t302u_repro_new_mbz3_stage2_v71_20261211/weights/data/t391_cascade/nnUNet_results/Dataset415_CASCADE_LITS28_LAX_GTCROP/nnUNetTrainerDA5_250epochs__nnUNetPlans__3d_fullres/fold_0/checkpoint_final.pth",
+        "status": "ready",
+        "final_mtime": "2026-11-09T22:20:02+08:00"
+      }
+    },
+    "amos_0086_liver": {
+      "sax2d": {
+        "dataset": 463,
+        "cfg": "2d",
+        "path": "/data/zhengquanxin/t302u_repro_new_mbz3_stage2_v71_20261211/weights/data/t391_cascade/new_mbz3/nnUNet_results/Dataset463_MBZ3_AMOS86_LIVER_SAX_GTCROP/nnUNetTrainerDA5_250epochs__nnUNetPlans__2d",
+        "checkpoint_final": "/data/zhengquanxin/t302u_repro_new_mbz3_stage2_v71_20261211/weights/data/t391_cascade/new_mbz3/nnUNet_results/Dataset463_MBZ3_AMOS86_LIVER_SAX_GTCROP/nnUNetTrainerDA5_250epochs__nnUNetPlans__2d/fold_0/checkpoint_final.pth",
+        "status": "ready",
+        "window": "GT_dilate4_pad16",
+        "source_crop": "Dataset421_CASCADE_AMOS86_LIVER_SAX_GTCROP"
+      },
+      "sax3d": {
+        "dataset": 421,
+        "cfg": "3d_fullres",
+        "path": "/data/zhengquanxin/t302u_repro_new_mbz3_stage2_v71_20261211/weights/data/t391_cascade/nnUNet_results/Dataset421_CASCADE_AMOS86_LIVER_SAX_GTCROP/nnUNetTrainerDA5_250epochs__nnUNetPlans__3d_fullres",
+        "checkpoint_final": "/data/zhengquanxin/t302u_repro_new_mbz3_stage2_v71_20261211/weights/data/t391_cascade/nnUNet_results/Dataset421_CASCADE_AMOS86_LIVER_SAX_GTCROP/nnUNetTrainerDA5_250epochs__nnUNetPlans__3d_fullres/fold_0/checkpoint_final.pth",
+        "status": "ready",
+        "final_mtime": "2026-11-09T21:22:56+08:00"
+      },
+      "lax2d": {
+        "dataset": 422,
+        "cfg": "2d",
+        "path": "/data/zhengquanxin/t302u_repro_new_mbz3_stage2_v71_20261211/weights/data/t391_cascade/nnUNet_results/Dataset422_CASCADE_AMOS86_LIVER_LAX_GTCROP/nnUNetTrainerDA5_250epochs__nnUNetPlans__2d",
+        "checkpoint_final": "/data/zhengquanxin/t302u_repro_new_mbz3_stage2_v71_20261211/weights/data/t391_cascade/nnUNet_results/Dataset422_CASCADE_AMOS86_LIVER_LAX_GTCROP/nnUNetTrainerDA5_250epochs__nnUNetPlans__2d/fold_0/checkpoint_final.pth",
+        "status": "ready",
+        "final_mtime": "2026-11-09T23:25:17+08:00"
+      },
+      "lax3d": {
+        "dataset": 422,
+        "cfg": "3d_fullres",
+        "path": "/data/zhengquanxin/t302u_repro_new_mbz3_stage2_v71_20261211/weights/data/t391_cascade/nnUNet_results/Dataset422_CASCADE_AMOS86_LIVER_LAX_GTCROP/nnUNetTrainerDA5_250epochs__nnUNetPlans__3d_fullres",
+        "checkpoint_final": "/data/zhengquanxin/t302u_repro_new_mbz3_stage2_v71_20261211/weights/data/t391_cascade/nnUNet_results/Dataset422_CASCADE_AMOS86_LIVER_LAX_GTCROP/nnUNetTrainerDA5_250epochs__nnUNetPlans__3d_fullres/fold_0/checkpoint_final.pth",
+        "status": "ready",
+        "final_mtime": "2026-11-10T01:25:21+08:00"
+      }
+    },
+    "amos_0086_spleen": {
+      "sax2d": {
+        "dataset": 464,
+        "cfg": "2d",
+        "path": "/data/zhengquanxin/t302u_repro_new_mbz3_stage2_v71_20261211/weights/data/t391_cascade/new_mbz3/nnUNet_results/Dataset464_MBZ3_AMOS86_SPLEEN_SAX_GTCROP/nnUNetTrainerDA5_250epochs__nnUNetPlans__2d",
+        "checkpoint_final": "/data/zhengquanxin/t302u_repro_new_mbz3_stage2_v71_20261211/weights/data/t391_cascade/new_mbz3/nnUNet_results/Dataset464_MBZ3_AMOS86_SPLEEN_SAX_GTCROP/nnUNetTrainerDA5_250epochs__nnUNetPlans__2d/fold_0/checkpoint_final.pth",
+        "status": "ready",
+        "window": "GT_dilate4_pad16",
+        "source_crop": "Dataset424_CASCADE_AMOS86_SPLEEN_SAX_GTCROP"
+      },
+      "sax3d": {
+        "dataset": 424,
+        "cfg": "3d_fullres",
+        "path": "/data/zhengquanxin/t302u_repro_new_mbz3_stage2_v71_20261211/weights/data/t391_cascade/nnUNet_results/Dataset424_CASCADE_AMOS86_SPLEEN_SAX_GTCROP/nnUNetTrainerDA5_250epochs__nnUNetPlans__3d_fullres",
+        "checkpoint_final": "/data/zhengquanxin/t302u_repro_new_mbz3_stage2_v71_20261211/weights/data/t391_cascade/nnUNet_results/Dataset424_CASCADE_AMOS86_SPLEEN_SAX_GTCROP/nnUNetTrainerDA5_250epochs__nnUNetPlans__3d_fullres/fold_0/checkpoint_final.pth",
+        "status": "ready",
+        "final_mtime": "2026-11-10T00:48:02+08:00"
+      },
+      "lax2d": {
+        "dataset": 425,
+        "cfg": "2d",
+        "path": "/data/zhengquanxin/t302u_repro_new_mbz3_stage2_v71_20261211/weights/data/t391_cascade/nnUNet_results/Dataset425_CASCADE_AMOS86_SPLEEN_LAX_GTCROP/nnUNetTrainerDA5_250epochs__nnUNetPlans__2d",
+        "checkpoint_final": "/data/zhengquanxin/t302u_repro_new_mbz3_stage2_v71_20261211/weights/data/t391_cascade/nnUNet_results/Dataset425_CASCADE_AMOS86_SPLEEN_LAX_GTCROP/nnUNetTrainerDA5_250epochs__nnUNetPlans__2d/fold_0/checkpoint_final.pth",
+        "status": "ready",
+        "final_mtime": "2026-11-09T23:37:38+08:00"
+      },
+      "lax3d": {
+        "dataset": 425,
+        "cfg": "3d_fullres",
+        "path": "/data/zhengquanxin/t302u_repro_new_mbz3_stage2_v71_20261211/weights/data/t391_cascade/nnUNet_results/Dataset425_CASCADE_AMOS86_SPLEEN_LAX_GTCROP/nnUNetTrainerDA5_250epochs__nnUNetPlans__3d_fullres",
+        "checkpoint_final": "/data/zhengquanxin/t302u_repro_new_mbz3_stage2_v71_20261211/weights/data/t391_cascade/nnUNet_results/Dataset425_CASCADE_AMOS86_SPLEEN_LAX_GTCROP/nnUNetTrainerDA5_250epochs__nnUNetPlans__3d_fullres/fold_0/checkpoint_final.pth",
+        "status": "ready",
+        "final_mtime": "2026-11-10T01:56:39+08:00"
+      }
+    },
+    "amos_0086_rkidney": {
+      "sax2d": {
+        "dataset": 465,
+        "cfg": "2d",
+        "path": "/data/zhengquanxin/t302u_repro_new_mbz3_stage2_v71_20261211/weights/data/t391_cascade/new_mbz3/nnUNet_results/Dataset465_MBZ3_AMOS86_RK_SAX_GTCROP/nnUNetTrainerDA5_250epochs__nnUNetPlans__2d",
+        "checkpoint_final": "/data/zhengquanxin/t302u_repro_new_mbz3_stage2_v71_20261211/weights/data/t391_cascade/new_mbz3/nnUNet_results/Dataset465_MBZ3_AMOS86_RK_SAX_GTCROP/nnUNetTrainerDA5_250epochs__nnUNetPlans__2d/fold_0/checkpoint_final.pth",
+        "status": "ready",
+        "window": "GT_dilate4_pad16",
+        "source_crop": "Dataset427_CASCADE_AMOS86_RK_SAX_GTCROP"
+      },
+      "sax3d": {
+        "dataset": 427,
+        "cfg": "3d_fullres",
+        "path": "/data/zhengquanxin/t302u_repro_new_mbz3_stage2_v71_20261211/weights/data/t391_cascade/nnUNet_results/Dataset427_CASCADE_AMOS86_RK_SAX_GTCROP/nnUNetTrainerDA5_250epochs__nnUNetPlans__3d_fullres",
+        "checkpoint_final": "/data/zhengquanxin/t302u_repro_new_mbz3_stage2_v71_20261211/weights/data/t391_cascade/nnUNet_results/Dataset427_CASCADE_AMOS86_RK_SAX_GTCROP/nnUNetTrainerDA5_250epochs__nnUNetPlans__3d_fullres/fold_0/checkpoint_final.pth",
+        "status": "ready",
+        "final_mtime": "2026-11-10T00:55:49+08:00"
+      },
+      "lax2d": {
+        "dataset": 428,
+        "cfg": "2d",
+        "path": "/data/zhengquanxin/t302u_repro_new_mbz3_stage2_v71_20261211/weights/data/t391_cascade/nnUNet_results/Dataset428_CASCADE_AMOS86_RK_LAX_GTCROP/nnUNetTrainerDA5_250epochs__nnUNetPlans__2d",
+        "checkpoint_final": "/data/zhengquanxin/t302u_repro_new_mbz3_stage2_v71_20261211/weights/data/t391_cascade/nnUNet_results/Dataset428_CASCADE_AMOS86_RK_LAX_GTCROP/nnUNetTrainerDA5_250epochs__nnUNetPlans__2d/fold_0/checkpoint_final.pth",
+        "status": "ready",
+        "final_mtime": "2026-11-10T00:19:40+08:00"
+      },
+      "lax3d": {
+        "dataset": 428,
+        "cfg": "3d_fullres",
+        "path": "/data/zhengquanxin/t302u_repro_new_mbz3_stage2_v71_20261211/weights/data/t391_cascade/nnUNet_results/Dataset428_CASCADE_AMOS86_RK_LAX_GTCROP/nnUNetTrainerDA5_250epochs__nnUNetPlans__3d_fullres",
+        "checkpoint_final": "/data/zhengquanxin/t302u_repro_new_mbz3_stage2_v71_20261211/weights/data/t391_cascade/nnUNet_results/Dataset428_CASCADE_AMOS86_RK_LAX_GTCROP/nnUNetTrainerDA5_250epochs__nnUNetPlans__3d_fullres/fold_0/checkpoint_final.pth",
+        "status": "ready",
+        "final_mtime": "2026-11-10T03:20:57+08:00"
+      }
+    },
+    "amos_0396_liver": {
+      "sax2d": {
+        "dataset": 466,
+        "cfg": "2d",
+        "path": "/data/zhengquanxin/t302u_repro_new_mbz3_stage2_v71_20261211/weights/data/t391_cascade/new_mbz3/nnUNet_results/Dataset466_MBZ3_AMOS396_LIVER_SAX_GTCROP/nnUNetTrainerDA5_250epochs__nnUNetPlans__2d",
+        "checkpoint_final": "/data/zhengquanxin/t302u_repro_new_mbz3_stage2_v71_20261211/weights/data/t391_cascade/new_mbz3/nnUNet_results/Dataset466_MBZ3_AMOS396_LIVER_SAX_GTCROP/nnUNetTrainerDA5_250epochs__nnUNetPlans__2d/fold_0/checkpoint_final.pth",
+        "status": "ready",
+        "window": "GT_dilate4_pad16",
+        "source_crop": "Dataset431_CASCADE_AMOS396_LIVER_SAX_GTCROP"
+      },
+      "sax3d": {
+        "dataset": 431,
+        "cfg": "3d_fullres",
+        "path": "/data/zhengquanxin/t302u_repro_new_mbz3_stage2_v71_20261211/weights/data/t391_cascade/nnUNet_results/Dataset431_CASCADE_AMOS396_LIVER_SAX_GTCROP/nnUNetTrainerDA5_250epochs__nnUNetPlans__3d_fullres",
+        "checkpoint_final": "/data/zhengquanxin/t302u_repro_new_mbz3_stage2_v71_20261211/weights/data/t391_cascade/nnUNet_results/Dataset431_CASCADE_AMOS396_LIVER_SAX_GTCROP/nnUNetTrainerDA5_250epochs__nnUNetPlans__3d_fullres/fold_0/checkpoint_final.pth",
+        "status": "ready",
+        "final_mtime": "2026-11-10T03:26:20+08:00"
+      },
+      "lax2d": {
+        "dataset": 432,
+        "cfg": "2d",
+        "path": "/data/zhengquanxin/t302u_repro_new_mbz3_stage2_v71_20261211/weights/data/t391_cascade/nnUNet_results/Dataset432_CASCADE_AMOS396_LIVER_LAX_GTCROP/nnUNetTrainerDA5_250epochs__nnUNetPlans__2d",
+        "checkpoint_final": "/data/zhengquanxin/t302u_repro_new_mbz3_stage2_v71_20261211/weights/data/t391_cascade/nnUNet_results/Dataset432_CASCADE_AMOS396_LIVER_LAX_GTCROP/nnUNetTrainerDA5_250epochs__nnUNetPlans__2d/fold_0/checkpoint_final.pth",
+        "status": "ready",
+        "final_mtime": "2026-11-10T03:00:48+08:00"
+      },
+      "lax3d": {
+        "dataset": 432,
+        "cfg": "3d_fullres",
+        "path": "/data/zhengquanxin/t302u_repro_new_mbz3_stage2_v71_20261211/weights/data/t391_cascade/nnUNet_results/Dataset432_CASCADE_AMOS396_LIVER_LAX_GTCROP/nnUNetTrainerDA5_250epochs__nnUNetPlans__3d_fullres",
+        "checkpoint_final": "/data/zhengquanxin/t302u_repro_new_mbz3_stage2_v71_20261211/weights/data/t391_cascade/nnUNet_results/Dataset432_CASCADE_AMOS396_LIVER_LAX_GTCROP/nnUNetTrainerDA5_250epochs__nnUNetPlans__3d_fullres/fold_0/checkpoint_final.pth",
+        "status": "ready",
+        "final_mtime": "2026-11-10T04:24:48+08:00"
+      }
+    },
+    "amos_0396_spleen": {
+      "sax2d": {
+        "dataset": 467,
+        "cfg": "2d",
+        "path": "/data/zhengquanxin/t302u_repro_new_mbz3_stage2_v71_20261211/weights/data/t391_cascade/new_mbz3/nnUNet_results/Dataset467_MBZ3_AMOS396_SPLEEN_SAX_GTCROP/nnUNetTrainerDA5_250epochs__nnUNetPlans__2d",
+        "checkpoint_final": "/data/zhengquanxin/t302u_repro_new_mbz3_stage2_v71_20261211/weights/data/t391_cascade/new_mbz3/nnUNet_results/Dataset467_MBZ3_AMOS396_SPLEEN_SAX_GTCROP/nnUNetTrainerDA5_250epochs__nnUNetPlans__2d/fold_0/checkpoint_final.pth",
+        "status": "ready",
+        "window": "GT_dilate4_pad16",
+        "source_crop": "Dataset434_CASCADE_AMOS396_SPLEEN_SAX_GTCROP"
+      },
+      "sax3d": {
+        "dataset": 434,
+        "cfg": "3d_fullres",
+        "path": "/data/zhengquanxin/t302u_repro_new_mbz3_stage2_v71_20261211/weights/data/t391_cascade/nnUNet_results/Dataset434_CASCADE_AMOS396_SPLEEN_SAX_GTCROP/nnUNetTrainerDA5_250epochs__nnUNetPlans__3d_fullres",
+        "checkpoint_final": "/data/zhengquanxin/t302u_repro_new_mbz3_stage2_v71_20261211/weights/data/t391_cascade/nnUNet_results/Dataset434_CASCADE_AMOS396_SPLEEN_SAX_GTCROP/nnUNetTrainerDA5_250epochs__nnUNetPlans__3d_fullres/fold_0/checkpoint_final.pth",
+        "status": "ready",
+        "final_mtime": "2026-11-10T04:50:13+08:00"
+      },
+      "lax2d": {
+        "dataset": 435,
+        "cfg": "2d",
+        "path": "/data/zhengquanxin/t302u_repro_new_mbz3_stage2_v71_20261211/weights/data/t391_cascade/nnUNet_results/Dataset435_CASCADE_AMOS396_SPLEEN_LAX_GTCROP/nnUNetTrainerDA5_250epochs__nnUNetPlans__2d",
+        "checkpoint_final": "/data/zhengquanxin/t302u_repro_new_mbz3_stage2_v71_20261211/weights/data/t391_cascade/nnUNet_results/Dataset435_CASCADE_AMOS396_SPLEEN_LAX_GTCROP/nnUNetTrainerDA5_250epochs__nnUNetPlans__2d/fold_0/checkpoint_final.pth",
+        "status": "ready",
+        "final_mtime": "2026-11-10T04:09:22+08:00"
+      },
+      "lax3d": {
+        "dataset": 435,
+        "cfg": "3d_fullres",
+        "path": "/data/zhengquanxin/t302u_repro_new_mbz3_stage2_v71_20261211/weights/data/t391_cascade/nnUNet_results/Dataset435_CASCADE_AMOS396_SPLEEN_LAX_GTCROP/nnUNetTrainerDA5_250epochs__nnUNetPlans__3d_fullres",
+        "checkpoint_final": "/data/zhengquanxin/t302u_repro_new_mbz3_stage2_v71_20261211/weights/data/t391_cascade/nnUNet_results/Dataset435_CASCADE_AMOS396_SPLEEN_LAX_GTCROP/nnUNetTrainerDA5_250epochs__nnUNetPlans__3d_fullres/fold_0/checkpoint_final.pth",
+        "status": "ready",
+        "final_mtime": "2026-11-10T06:21:37+08:00"
+      }
+    },
+    "amos_0396_rkidney": {
+      "sax2d": {
+        "dataset": 468,
+        "cfg": "2d",
+        "path": "/data/zhengquanxin/t302u_repro_new_mbz3_stage2_v71_20261211/weights/data/t391_cascade/new_mbz3/nnUNet_results/Dataset468_MBZ3_AMOS396_RK_SAX_GTCROP/nnUNetTrainerDA5_250epochs__nnUNetPlans__2d",
+        "checkpoint_final": "/data/zhengquanxin/t302u_repro_new_mbz3_stage2_v71_20261211/weights/data/t391_cascade/new_mbz3/nnUNet_results/Dataset468_MBZ3_AMOS396_RK_SAX_GTCROP/nnUNetTrainerDA5_250epochs__nnUNetPlans__2d/fold_0/checkpoint_final.pth",
+        "status": "ready",
+        "window": "GT_dilate4_pad16",
+        "source_crop": "Dataset437_CASCADE_AMOS396_RK_SAX_GTCROP"
+      },
+      "sax3d": {
+        "dataset": 437,
+        "cfg": "3d_fullres",
+        "path": "/data/zhengquanxin/t302u_repro_new_mbz3_stage2_v71_20261211/weights/data/t391_cascade/nnUNet_results/Dataset437_CASCADE_AMOS396_RK_SAX_GTCROP/nnUNetTrainerDA5_250epochs__nnUNetPlans__3d_fullres",
+        "checkpoint_final": "/data/zhengquanxin/t302u_repro_new_mbz3_stage2_v71_20261211/weights/data/t391_cascade/nnUNet_results/Dataset437_CASCADE_AMOS396_RK_SAX_GTCROP/nnUNetTrainerDA5_250epochs__nnUNetPlans__3d_fullres/fold_0/checkpoint_final.pth",
+        "status": "ready",
+        "final_mtime": "2026-11-10T05:51:18+08:00"
+      },
+      "lax2d": {
+        "dataset": 438,
+        "cfg": "2d",
+        "path": "/data/zhengquanxin/t302u_repro_new_mbz3_stage2_v71_20261211/weights/data/t391_cascade/nnUNet_results/Dataset438_CASCADE_AMOS396_RK_LAX_GTCROP/nnUNetTrainerDA5_250epochs__nnUNetPlans__2d",
+        "checkpoint_final": "/data/zhengquanxin/t302u_repro_new_mbz3_stage2_v71_20261211/weights/data/t391_cascade/nnUNet_results/Dataset438_CASCADE_AMOS396_RK_LAX_GTCROP/nnUNetTrainerDA5_250epochs__nnUNetPlans__2d/fold_0/checkpoint_final.pth",
+        "status": "ready",
+        "final_mtime": "2026-11-10T04:59:15+08:00"
+      },
+      "lax3d": {
+        "dataset": 438,
+        "cfg": "3d_fullres",
+        "path": "/data/zhengquanxin/t302u_repro_new_mbz3_stage2_v71_20261211/weights/data/t391_cascade/nnUNet_results/Dataset438_CASCADE_AMOS396_RK_LAX_GTCROP/nnUNetTrainerDA5_250epochs__nnUNetPlans__3d_fullres",
+        "checkpoint_final": "/data/zhengquanxin/t302u_repro_new_mbz3_stage2_v71_20261211/weights/data/t391_cascade/nnUNet_results/Dataset438_CASCADE_AMOS396_RK_LAX_GTCROP/nnUNetTrainerDA5_250epochs__nnUNetPlans__3d_fullres/fold_0/checkpoint_final.pth",
+        "status": "ready",
+        "final_mtime": "2026-11-10T07:11:41+08:00"
+      }
+    },
+    "amos_0595_liver": {
+      "sax2d": {
+        "dataset": 469,
+        "cfg": "2d",
+        "path": "/data/zhengquanxin/t302u_repro_new_mbz3_stage2_v71_20261211/weights/data/t391_cascade/new_mbz3/nnUNet_results/Dataset469_MBZ3_AMOS595_LIVER_SAX_GTCROP/nnUNetTrainerDA5_250epochs__nnUNetPlans__2d",
+        "checkpoint_final": "/data/zhengquanxin/t302u_repro_new_mbz3_stage2_v71_20261211/weights/data/t391_cascade/new_mbz3/nnUNet_results/Dataset469_MBZ3_AMOS595_LIVER_SAX_GTCROP/nnUNetTrainerDA5_250epochs__nnUNetPlans__2d/fold_0/checkpoint_final.pth",
+        "status": "ready",
+        "window": "GT_dilate4_pad16",
+        "source_crop": "Dataset441_CASCADE_AMOS595_LIVER_SAX_GTCROP"
+      },
+      "sax3d": {
+        "dataset": 441,
+        "cfg": "3d_fullres",
+        "path": "/data/zhengquanxin/t302u_repro_new_mbz3_stage2_v71_20261211/weights/data/t391_cascade/nnUNet_results/Dataset441_CASCADE_AMOS595_LIVER_SAX_GTCROP/nnUNetTrainerDA5_250epochs__nnUNetPlans__3d_fullres",
+        "checkpoint_final": "/data/zhengquanxin/t302u_repro_new_mbz3_stage2_v71_20261211/weights/data/t391_cascade/nnUNet_results/Dataset441_CASCADE_AMOS595_LIVER_SAX_GTCROP/nnUNetTrainerDA5_250epochs__nnUNetPlans__3d_fullres/fold_0/checkpoint_final.pth",
+        "status": "ready",
+        "final_mtime": "2026-11-10T07:24:29+08:00"
+      },
+      "lax2d": {
+        "dataset": 442,
+        "cfg": "2d",
+        "path": "/data/zhengquanxin/t302u_repro_new_mbz3_stage2_v71_20261211/weights/data/t391_cascade/nnUNet_results/Dataset442_CASCADE_AMOS595_LIVER_LAX_GTCROP/nnUNetTrainerDA5_250epochs__nnUNetPlans__2d",
+        "checkpoint_final": "/data/zhengquanxin/t302u_repro_new_mbz3_stage2_v71_20261211/weights/data/t391_cascade/nnUNet_results/Dataset442_CASCADE_AMOS595_LIVER_LAX_GTCROP/nnUNetTrainerDA5_250epochs__nnUNetPlans__2d/fold_0/checkpoint_final.pth",
+        "status": "ready",
+        "final_mtime": "2026-11-10T05:42:34+08:00"
+      },
+      "lax3d": {
+        "dataset": 442,
+        "cfg": "3d_fullres",
+        "path": "/data/zhengquanxin/t302u_repro_new_mbz3_stage2_v71_20261211/weights/data/t391_cascade/nnUNet_results/Dataset442_CASCADE_AMOS595_LIVER_LAX_GTCROP/nnUNetTrainerDA5_250epochs__nnUNetPlans__3d_fullres",
+        "checkpoint_final": "/data/zhengquanxin/t302u_repro_new_mbz3_stage2_v71_20261211/weights/data/t391_cascade/nnUNet_results/Dataset442_CASCADE_AMOS595_LIVER_LAX_GTCROP/nnUNetTrainerDA5_250epochs__nnUNetPlans__3d_fullres/fold_0/checkpoint_final.pth",
+        "status": "ready",
+        "final_mtime": "2026-11-10T07:50:12+08:00"
+      }
+    }
+  },
+  "t408_note": "NEW pack. Points at the same 40 new_mbz1 checkpoint_final files. Does not overwrite packs/new_mbz1, its smoke dirs, or any finals. Inference ROI is a single TotalSeg dilate4+pad16 window for all four arms (not the SAX-pred cascade used by new_mbz1). Missing/empty TotalSeg → stop.",
+  "infer_roi": "TS_dilate4_pad16",
+  "lax_after_crop": {
+    "cor": [
+      1,
+      0,
+      2
+    ],
+    "sag": [
+      2,
+      1,
+      0
+    ],
+    "cube": 480,
+    "header_mm": [
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  "no_gt_roi_fallback": true,
+  "weights_identical_to": "new_mbz1"
+}

@@ -1,0 +1,9 @@
+experiment,verified,selected,mode,anchor_count,anchors_preserved,source_hashes,output_hashes
+amos_legacy,True,dual_fixed,legacy,6956,6956,6,6
+amos_general_ct,True,dual_fixed,2.5d,6956,6956,6,6
+ct_slope_half_intercept,True,dual_fixed,legacy,6956,6956,6,6
+ct_slope_two_intercept,True,dual_fixed,legacy,6956,6956,6,6
+mri_style_ct,True,dual_fixed,2.5d,6956,6956,6,6
+synthetic_3d,True,dual_fixed,3d,961,961,6,6
+lits_phantom,True,dual_fixed,2.5d,2022,2022,6,6
+liver_mri_phantom,True,dual_fixed,2.5d,2022,2022,6,6
