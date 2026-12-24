@@ -7,7 +7,7 @@
 
 本工程由上游复现包 `t307u_repro_new_mbz3_stage2_v71_noabl_no3model_20261213` 整理而来。**算法计算逻辑和默认超参数都没有改动**，只整理了目录、文件名、注释、路径参数和运行脚本。原文件与新文件的对应关系、改动明细见 [整理说明.md](整理说明.md)。
 
-> 论文中声明的代码地址：https://github.com/zhqx511/SegVotSDFR 。本整理结果只保存在本地，没有推送到 GitHub。
+> 论文中声明的代码地址：https://github.com/zhqx511/SegVotSDFR 。
 
 ## 目录结构
 
